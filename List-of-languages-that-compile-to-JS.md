@@ -143,7 +143,7 @@
 
 | Name | Description |
 | :---- | :---- |
-| [PYXC-PJ](https://github.com/andrewschaaf/pyxc-pj/) | [CS friend] Python to JS. Can generate a (line/col)-number mappings file. |
+| [PYXC-PJ](https://github.com/andrewschaaf/pyxc-pj/) | [CS friend] Python to JS. Can generate a (line/col)-number mappings file. (Dead. Last updated 8 years ago.)|
 | [Pyjamas](http://pyjs.org/) | Python to JS. |
 | [Pyjaco](https://github.com/chrivers/pyjaco) | Python to JavaScript compiler with module support. |
 | [Pyjs](https://github.com/anandology/pyjs) | Python to (readable) JS. |
