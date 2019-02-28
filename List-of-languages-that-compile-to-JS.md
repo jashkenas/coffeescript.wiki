@@ -365,7 +365,7 @@
 | [Nim](http://nim-lang.org) | Compiles to C, C++, Objective-C, and JavaScript |
 | [Monkey](http://www.monkey-x.com/) | A Basic-like programming language that compiles to several platforms (JavaScript, ActionScript 3, C++, Java, C#). The main application/game framework is [commercial]. |
 | [defrac](https://www.defrac.com/) | Compiles Java bytecode to several platforms (including JavaScript) |
-| [C Programming Language](http://cito.sourceforge.net/) | Automatically translated to C, Java, C#, JavaScript, ActionScript, Perl and D. |
+| [Ć Programming Language](http://cito.sourceforge.net/) | Automatically translated to C, Java, C#, JavaScript, ActionScript, Perl and D. |
 | [Skew](https://github.com/evanw/skew) | A web-first, cross-platform programming language with an optimizing compiler (compiles to JS and C++) |
 
 ### Tierless languages (produce both client & server)
