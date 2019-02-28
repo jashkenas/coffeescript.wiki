@@ -36,7 +36,7 @@
 | [ki](http://ki-lang.org) | Clojure-like syntax, [mori](http://swannodette.github.io/mori/)’s immutable data structures in a few [sweet.js](http://sweetjs.org) macros. Can be intermixed with JavaScript. *[○](#clojure-like “this item appears twice in this list; jump to its other instance”)* |
 | [jisp](http://jisp.io/) | A JS-native and axiomatic Lisp that focuses on the core ideas of code-as-data, S-expressions, and macros, introducing as few new concepts as possible. *[○](#other “this item appears twice in this list; jump to its other instance”)* |
 | [Ham](https://github.com/jameskeane/ham-script) | Looks very similar to JavaScript at first, but offers (hopefully) many useful features |
-| [GorillaScript](http://ckknight.github.com/gorillascript/) |  Compile-to-JavaScript language designed to empower the user while attempting to prevent some common errors, offers Macros, optional Typing, and asynchronous syntax. |
+| [GorillaScript](http://ckknight.github.com/gorillascript/) | Compile-to-JavaScript language designed to empower the user while attempting to prevent some common errors, offers Macros, optional Typing, and asynchronous syntax. |
 | [RedScript](https://github.com/AdamBrodzinski/RedScript) | Ruby-flavored JavaScript. |
 | [Daonode](https://github.com/chaosim/daonode) | Functional logic solver, compiler. |
 | [LiteScript](https://github.com/luciotato/LiteScript) | Literate, highly-readable, type annotated, imperative language that compiles to JavaScript. |
@@ -77,7 +77,7 @@
 | [Dart](http://www.dartlang.org/) | C/Java-like syntax with optional typing by Google. |
 | [TypeScript](http://www.typescriptlang.org/) | Typed superset of JavaScript by Microsoft. |
 | [TeJaS](http://www.jswebtools.org/) | From Brown PLT. Types for JavaScript (itself). |
-| [asm.js](http://asmjs.org/) | Subset of JavaScript that can be used as a low-level, efficient target language for compilers.  Now included in Firefox. |
+| [asm.js](http://asmjs.org/) | Subset of JavaScript that can be used as a low-level, efficient target language for compilers. Now included in Firefox. |
 | [JavaScript++](http://www.jspplang.org/) | JavaScript superset with classes, type checking, among other features |
 | [Mascara](http://www.mascaraengine.com/) | [commercial] Enhances JavaScript with powerful features like classes, namespaces and type-checking. |
 | [Roy](http://roy.brianmckenna.org/) | Tries to meld JavaScript semantics with some features common in static functional languages |
@@ -115,7 +115,7 @@
 | [jangaroo](http://www.jangaroo.net/home/) | AS3 (ActionScript) to JavaScript. |
 | [Flapjax](http://flapjax-lang.org/) | Event-driven, reactive evaluation. |
 | [jLang](http://jlang.org/) | Adds object oriented syntax, namespaces, operators overriding |
-| [Restrict Mode](http://restrictmode.org/) | |
+| [Restrict Mode](http://restrictmode.org/) |  |
 | [TIScript](http://www.codeproject.com/KB/recipes/TIScript.aspx) | Gentle extension of JavaScript |
 | [Six](https://github.com/matthewrobb/six) | Six is a language super-set of JavaScript that enables new syntactic features from the 6th edition of ECMAScript to be used, through a transpiler, in your scripts today. |
 | [js--](https://github.com/janpaul123/jsdares/tree/master/app/jsmm-applet/jsmm) | JavaScript subset for [interactive/visual programming](http://www.jsdares.com/blindfold). |
@@ -143,7 +143,7 @@
 
 | Name | Description |
 | :---- | :---- |
-| [PYXC-PJ](https://github.com/andrewschaaf/pyxc-pj/) | [CS friend] Python to JS. Can generate a (line/col)-number mappings file. (Dead. Last updated 8 years ago.)|
+| [PYXC-PJ](https://github.com/andrewschaaf/pyxc-pj/) | [CS friend] Python to JS. Can generate a (line/col)-number mappings file. (Dead. Last updated 8 years ago.) |
 | [Pyjamas](http://pyjs.org/) | Python to JS. |
 | [Pyjaco](https://github.com/chrivers/pyjaco) | Python to JavaScript compiler with module support. |
 | [Pyjs](https://github.com/anandology/pyjs) | Python to (readable) JS. |
@@ -152,22 +152,22 @@
 | [PyvaScript](http://www.allbuttonspressed.com/blog/django/2010/07/PyvaScript-Pythonic-syntax-for-your-browser) | Python-like syntax to JavaScript. |
 | [RapydScript](https://github.com/atsepkov/RapydScript) | JavaScript with a Pythonic syntax. |
 | [Bulbul](https://github.com/ahmedaliadeel/bulbul) | Python3 to JavaScript/ES6/ES7 compiler. Apparently the only Python-to-JS compiler intended to provide support for AngularJS, React, Aurelia and other modern JS libs. |
-| [Brython](https://github.com/brython-dev/brython) | Browser Python. Embed Python 3 in &lt;script type=”text/python”&gt; |
+| [Brython](https://github.com/brython-dev/brython) | Browser Python. Embed Python 3 in <script type=”text/python”> |
 | [PythonScript](http://apppyjs.appspot.com/) | Python-like compiled to JavaScript |
-| [pythonscript](https://github.com/DenerosArmy/pythonscript) | Python compiled to readable JavaScript using  the AST. (proof of concept) |
+| [pythonscript](https://github.com/DenerosArmy/pythonscript) | Python compiled to readable JavaScript using the AST. (proof of concept) |
 | [Rusthon](https://github.com/rusthon/Rusthon) | Integrates several python to js methods into one project. Very Active. Not only for JS & Py, but also Go, C, Nim, etc. |
 | [PyPyJS](https://github.com/pypyjs/pypyjs) | PyPy. Compiled into JavaScript using Emscripten. JIT-compiling to JavaScript at runtime. |
 | [Batavia](https://github.com/pybee/batavia) | Run Python bytecode in the browser |
 | [Transcrypt](http://www.transcrypt.org) | New Python 3.5 to JavaScript transpiler. Supports multiple inheritance, bound function assignment, selective operator overloading, highly readable JS output, sourcemaps, small downloads, fast execution using call memoizing. Integrated with closure compiler / minifier, optional static checker and fabric.js graphics lib for HTML5 canvas. |
 | [pseudo-python](https://github.com/alehander42/pseudo-python) | A restricted python to javascript/c#/go/ruby compiler |
-|[JavaScripthon](https://github.com/azazel75/metapensiero.pj)|Transpile Python3.5 to ES6 and to ES5 (with the help of BabelJS, but w/o the need for nodejs). Supports classes, generators, async functions.
+| [JavaScripthon](https://github.com/azazel75/metapensiero.pj) | Transpile Python3.5 to ES6 and to ES5 (with the help of BabelJS, but w/o the need for nodejs). Supports classes, generators, async functions. |
 
 ### Erlang
 
 | Name | Description |
 | :---- | :---- |
 | [Shen](https://synrc.com/apps/n2o/doc/web/macros.htm) | First and yet smallest Erlang JavaScript Compiler based on Erlang AST. It allows you to translate Elixir, Joxa, [Lol](https://github.com/b0oh/lol) and Erlang programs to JavaScript with erlc. [JavaScript/OTP subset](http://synrc.github.io/shen/). Has node npm package called [erlang-shen-js](https://www.npmjs.org/package/erlang-shen-js). |
-| [LuvvieScript](http://luvv.ie) | A browser-based dom-scripting language that is a strict sub-set of Erlang which is AST-to-AST transpiled to JavaScript ([code ](https://github.com/hypernumbers/luvviescript)) |
+| [LuvvieScript](http://luvv.ie) | A browser-based dom-scripting language that is a strict sub-set of Erlang which is AST-to-AST transpiled to JavaScript ([code](https://github.com/hypernumbers/luvviescript) ) |
 | [browserl](http://svahne.github.com/browserl/) | Erlang Emulator written in JavaScript |
 
 ### Elixir
@@ -236,7 +236,7 @@
 | [WootzJs](https://github.com/kswoll/WootzJs) | C# to Javascript cross-compiler built on top of Microsoft Roslyn, which handles the complex process of converting your C# code into syntax trees with symbol information |
 | [DuoCode](http://duoco.de/) | C#-to-JavaScript compiler powered by [Microsoft Roslyn](https://github.com/dotnet/roslyn) |
 | [Bridge.NET](http://bridge.net/) | Open Source C#-to-JavaScript compiler using [Microsoft Roslyn](https://github.com/dotnet/roslyn). Includes support for jQuery + many other frameworks. Developed and well supported by a professional team. Try online at [Deck.NET](http://deck.net). |
-| [Fable](https://github.com/fsprojects/Fable) | F# to JavaScript Compiler  |
+| [Fable](https://github.com/fsprojects/Fable) | F# to JavaScript Compiler |
 
 ### Lisp, Scheme
 
@@ -256,7 +256,7 @@
 | Name | Description |
 | :---- | :---- |
 | [BiwaScheme](http://www.biwascheme.org/) | Scheme(R6RS) in JavaScript |
-| [Fargo](https://github.com/jcoglan/fargo) | Scheme in JavaScript   |
+| [Fargo](https://github.com/jcoglan/fargo) | Scheme in JavaScript |
 | [Moby Scheme](https://github.com/dyoo/moby-scheme) | A Scheme running in JS. |
 | [nconc](https://github.com/patrickdlogan/nconc) | Scheme interpreter in JavaScript with stack-friendly tail calls and full call/cc |
 | [Scheje](http://github.com/turbopape/scheje) | A Little Scheme on Top of Clojure - compiles on Node.js and the Browser. |
@@ -298,10 +298,10 @@
 | [UHC](http://www.cs.uu.nl/wiki/bin/view/Ehc/UhcUserDocumentation#5_7_3_jscript_Core_based_JavaScr) | (Utrecht Haskell Compiler) backend converts UHC core to JavaScript, allowing the compiling of Haskell code to JS. |
 | [ghcjs](https://github.com/ghcjs/ghcjs) | Compile normal Haskell into JS |
 | [jmacro](http://hackage.haskell.org/package/jmacro) | Quasi-Quoted JS that you can insert Haskell values into (there is also [shakespeare-js](http://hackage.haskell.org/package/shakespeare-js) for that purpose), but also supports a more Haskellish syntactic version of JavaScript. |
-| [lambdascript](https://github.com/aculich/lambdascript) | Compile a subset of Haskell into JS
+| [lambdascript](https://github.com/aculich/lambdascript) | Compile a subset of Haskell into JS |
 | [YHC](http://www.haskell.org/haskellwiki/Yhc/JavaScript) | (York Haskell Compiler) backend, as above but with YHC core language. |
-| [jshaskell](http://code.google.com/p/jshaskell/) | |
-| [haste](https://github.com/valderman/haste-compiler) | |
+| [jshaskell](http://code.google.com/p/jshaskell/) |  |
+| [haste](https://github.com/valderman/haste-compiler) |  |
 | [fay](https://github.com/faylang/fay/wiki) | A proper subset of Haskell that compiles to JavaScript |
 | [forml](http://texodus.github.io/forml/index.html) | A contemporary programming language intended to approximate the safety of Haskell and the expressiveness of Ruby. |
 
@@ -312,7 +312,7 @@
 | [Amber](http://amber-lang.net/) | Formerly known as Jtalk |
 | [Clamato](http://clamato.net/) | A Smalltalk dialect that is designed to operate within the JavaScript runtime. |
 | [Silver Smalltalk](http://silversmalltalk.wordpress.com/) | [commercial?] Smalltalk in the browser. (Still active?) |
-| [Lively Kernel](http://www.lively-kernel.org/) | Smalltalk/squeak-like development environment in the browser.  See also [Avocado](http://avocadojs.com/), built on top of it. |
+| [Lively Kernel](http://www.lively-kernel.org/) | Smalltalk/squeak-like development environment in the browser. See also [Avocado](http://avocadojs.com/), built on top of it. |
 | [Little Smallscript](https://github.com/ympbyc/LittleSmallscript) | Little Smalltalk to JavaScript translator. |
 | [SqueakJS](https://bertfreudenberg.github.io/SqueakJS/) | Squeak VM in Javascript |
 | [PharoJS](https://github.com/bouraqadi/PharoJS) | PharoJS is a [Pharo](http://pharo.org/) to JavaScript compiler and infrastructure for remote test and debugging. The goal is to enable developing apps in [Pharo](http://pharo.org/) while deploying them on top of a JavaScript engine. |
@@ -321,12 +321,12 @@
 
 | Name | Description |
 | :---- | :---- |
-| [Emscripten](http://emscripten.org/) | LLVM to JavaScript compiler.  LLVM is “an aggressive open-source compiler for C and C++,” as well as other languages. |
+| [Emscripten](http://emscripten.org/) | LLVM to JavaScript compiler. LLVM is “an aggressive open-source compiler for C and C++,” as well as other languages. |
 | [Cheerp](http://leaningtech.com/cheerp/) | (formerly Duetto) “compiles C++ applications to binary code and JavaScript. Based and integrated into the LLVM/clang infrastructure” |
 | [maja](http://lethalman.hostei.com/maja/index.html) | Vala (gobject) to JavaScript |
 | [Clue](http://cluecc.sourceforge.net/) | C language compiler to different runtimes (Lua, JS, Perl 5, C, Java, CL). |
 | [LLJS](http://lljs.org/) | Typed dialect of JavaScript that offers a C-like type system with manual memory management |
-| [Mandreel](http://mandreel.com/) |  Can convert C++ and Objective-C applications based on OpenGL ES to JavaScript or Action Script 3 web application. |
+| [Mandreel](http://mandreel.com/) | Can convert C++ and Objective-C applications based on OpenGL ES to JavaScript or Action Script 3 web application. |
 | [Bonsai-C](https://github.com/gasman/bonsai-c) | Convert C code to asm.js |
 
 ### Basic
@@ -336,14 +336,14 @@
 | [NS Basic/App Studio](http://www.nsbasic.com/app/) | [commercial] Visual Basic-style BASIC to JavaScript compiler. Includes IDE. Targets iOS and Android |
 | [qb.js](http://stevehanov.ca/blog/index.php?id=92/) | An implementation of QBASIC in JavaScript |
 | [Spiderbasic](http://www.spiderbasic.com) | [commercial] SpiderBasic is new web client-side programming language based on established BASIC rules. Its main purpose is to allow development of very complex, windowed based web applications. It provides a large commandset to handle complex and reactive GUI, 2D games, and many more in a coherent manner. |
-| Monkey (see below) | |
+| Monkey (see below) |
 
 ### Pascal, Modula, Oberon
 
 | Name | Description |
 | :---- | :---- |
 | [Smart Mobile Studio](http://op4js.optimalesystemer.no/) | [commercial] Object Pascal to JavaScript compiler and Delphi like IDE that brings classes, inheritance, interfaces and more to JavaScript |
-| [Elevate Web Builder](http://www.elevatesoft.com/products?category=ewb) | [commercial]  Visual development tool for web applications that compiles standard Object Pascal source code into JavaScript |
+| [Elevate Web Builder](http://www.elevatesoft.com/products?category=ewb) | [commercial] Visual development tool for web applications that compiles standard Object Pascal source code into JavaScript |
 | [Oberon 07](https://github.com/vladfolts/oberonjs) | Translates Oberon to JavaScript code ready to be run in web browser or nodejs. Compiler itself is written in Oberon (with extensions) and compiled to JavaScript. |
 
 ### Go
@@ -353,7 +353,6 @@
 | [Go2js](https://github.com/kless/go2js) | Line-to-line translator from Go to JavaScript. |
 | [GopherJS](https://github.com/gopherjs/gopherjs) | A compiler from Go to JavaScript. |
 | [TARDISgo](https://tardisgo.github.io) | Compile Golang to Haxe (then on to JavaScript, Flash, Java, C++, C#, PHP, Python & Neko) |
-
 
 ### Multitarget
 
@@ -388,20 +387,20 @@
 | [SCION SCXML](http://scion.scxml.io/) | Tools for W3C [State Chart XML](https://www.w3.org/TR/scxml/), a state machine language. Tools include an SCXML-to-JS compiler and graphical debugger. |
 | [Waterbear](http://waterbearlang.com/) | Tool for making Scratch-inspired block-based languages on the web. Examples include blocks for JavaScript, ProcessingJS, NodeJS, and more. |
 | [Snap](http://snap.berkeley.edu/snapsource/snap.html) | JavaScript of BYOB, which is a fork of [Scratch](http://scratch.mit.edu/) |
-| [ScriptBlocks](http://code.google.com/p/scriptblocks/) | |
-| [Illumination](http://radicalbreeze.com/) | [Commercial] Visual, cross-platform tool creates apps for Android, iPhone, iPad, Desktops and HTML5 or Flash websites.  [The I language](http://blog.radicalbreeze.com/?p=213) underlies the tool. |
+| [ScriptBlocks](http://code.google.com/p/scriptblocks/) |  |
+| [Illumination](http://radicalbreeze.com/) | [Commercial] Visual, cross-platform tool creates apps for Android, iPhone, iPad, Desktops and HTML5 or Flash websites. [The I language](http://blog.radicalbreeze.com/?p=213) underlies the tool. |
 | [JsMaker](http://jsmaker.com/jsmaker/) | Visual JavaScript programming |
 | [Meemoo](http://meemoo.org/) | Flow-based visual programming framework for hackable web apps |
 | [NoFlo](http://noflojs.org/) | JavaScript implementation of Flow-Based Programming. Programs (network graphs) can be visually created with [DrawFBP](http://www.jpaulmorrison.com/cgi-bin/wiki.pl?DrawFBP) |
 | [Blockly](http://code.google.com/p/google-blockly/) | Web-based, graphical programming language. Users can drag blocks together to build an application |
-| [Maeda Block](http://junk.wise9.jp/maeda/) | Visual game programming language powered by enchant.js and Google Blockly.  See also the [Japanese version](http://maedablock.jp/). |
+| [Maeda Block](http://junk.wise9.jp/maeda/) | Visual game programming language powered by enchant.js and Google Blockly. See also the [Japanese version](http://maedablock.jp/). |
 
 ### SQL
 
 | Name | Description |
 | :---- | :---- |
-| [sql-parser](https://github.com/forward/sql-parser) | |
-| [sqld3](https://github.com/steveyen/sqld3) | |
+| [sql-parser](https://github.com/forward/sql-parser) |  |
+| [sqld3](https://github.com/steveyen/sqld3) |  |
 | [Alasql](https://github.com/agershun/alasql) | SQL to JavaScript parser and compiler |
 | [sql.js](https://github.com/kripken/sql.js) | SQLite compiled to javascript |
 | [RBQL](https://rbql.org) | SQL-like language that compiles to JavaScript and Python |
@@ -431,11 +430,11 @@
 | [Plaid](http://www.plaid-lang.org) | A gradually-typed, typestate-oriented language designed as a better Java. |
 | [Quixe](https://github.com/erkyrath/quixe) | A Glulx VM interpreter written in JavaScript |
 | [Gnusto](https://github.com/curiousdannii/gnusto) | A Z-Machine VM interpreter written in JavaScript |
-| [Logo Interpreter](http://www.calormen.com/logo/) | |
+| [Logo Interpreter](http://www.calormen.com/logo/) |  |
 | [Reb2Static](https://github.com/jankom/RebToStatic) | Rebol to JavaScript |
 | [RPN](https://github.com/adrusi/rpn) | Interpreter for a language with a Reverse Polish Notation syntax. |
-| [jsForth](http://forthfreak.net/jsforth80x25.html) | |
-| [wForth](http://solidcoding.blogspot.com/2008/12/wforth-javascript-forth-interpreter.html) | |
+| [jsForth](http://forthfreak.net/jsforth80x25.html) |  |
+| [wForth](http://solidcoding.blogspot.com/2008/12/wforth-javascript-forth-interpreter.html) |  |
 | [Agda](http://wiki.portal.chalmers.se/agda/pmwiki.php) | A dependently typed functional programming language and mechanized proof assistant |
 | [XLCC](https://github.com/baxtree/xlcc) | Interpret LCC into JavaScript on node |
 | [SMLtoJs](http://www.smlserver.org/smltojs/) | SML to JavaScript compiler |
@@ -462,17 +461,17 @@
 | Name | Description |
 | :---- | :---- |
 | [Narcissus](https://github.com/mozilla/narcissus/) | Mozilla’s experimental JavaScript compiler in JavaScript by Brendan Eich and others. |
-| [CommonJS version in DoctorJS](https://github.com/mozilla/doctorjs/tree/master/lib/jsctags/narcissus) | |
-| [Jasy: Python port of Narcissus with some enhancements](https://github.com/wpbasti/jasy/tree/master/lib/jasy/parser) | |
+| [CommonJS version in DoctorJS](https://github.com/mozilla/doctorjs/tree/master/lib/jsctags/narcissus) |  |
+| [Jasy: Python port of Narcissus with some enhancements](https://github.com/wpbasti/jasy/tree/master/lib/jasy/parser) |  |
 | [PyNarcissus](http://code.google.com/p/pynarcissus/) | Narcissus’s parser ported to Python (used in [pyjon](http://code.google.com/p/pyjon/)) |
 | [rbnarcissus](http://code.google.com/p/rbnarcissus/) | Narcissus’ parser ported to Ruby. |
 | [Traceur](http://code.google.com/p/traceur-compiler/) | Google’s vehicle for JavaScript Language Design Experimentation |
-| [EcmaScript 5 Parser (es-lab)](http://es-lab.googlecode.com/svn/trunk/site/esparser/index.html) | |
-| [EcmaScript 5 Parser (qfox)](http://esparser.qfox.nl/) | |
+| [EcmaScript 5 Parser (es-lab)](http://es-lab.googlecode.com/svn/trunk/site/esparser/index.html) |  |
+| [EcmaScript 5 Parser (qfox)](http://esparser.qfox.nl/) |  |
 | [reflect.js](https://github.com/zaach/reflect.js) | Implementation of Mozilla’s (SpiderMonkey) [Parser API](https://developer.mozilla.org/en/SpiderMonkey/Parser_API) in JavaScript |
 | [bdParse](https://github.com/altoviso/bdParse) | A JavaScript LL(1) parser in JavaScript |
 | [parse-js](http://marijnhaverbeke.nl/parse-js/) | Common Lisp JavaScript parser |
-| [ZeParser](https://github.com/qfox/ZeParser) | |
+| [ZeParser](https://github.com/qfox/ZeParser) |  |
 | [Esprima](http://esprima.org) | Educational (but fast) ECMAScript parser with output compatible to [Mozilla Parser API](https://developer.mozilla.org/en/SpiderMonkey/Parser_API) |
 | [js.js](https://github.com/jterrace/js.js) | A JavaScript JavaScript interpreter. Instead of trying to create an interpreter from scratch, SpiderMonkey is compiled into LLVM and then emscripten translates the output into JavaScript. |
 | [sweet.js](http://sweetjs.org/) | Brings hygienic macros to JavaScript. Lets you write extensions to JavaScript that must be invoked by the user. |
@@ -485,7 +484,7 @@
 | Name | Description |
 | :---- | :---- |
 | [Closure Compiler](http://code.google.com/closure/compiler/) | An optimizing compiler. Can generate a (line/col)-number mappings file. |
-| [UglifyJS](https://github.com/mishoo/UglifyJS2) | |
+| [UglifyJS](https://github.com/mishoo/UglifyJS2) |
 
 #### JavaScript Parser Generators
 
@@ -513,7 +512,7 @@
 | Name | Description |
 | :---- | :---- |
 | [WebAssembly](https://www.w3.org/community/webassembly/) | W3C cross-browser collaboration on a new, portable, size- and load-time-efficient format suitable for compilation to the web. |
-| [Closure Compiler AST Documentation](https://docs.google.com/viewer?url=http%3A%2F%2Fclosure-compiler.googlecode.com%2Ffiles%2Fclosure-compiler-ast.pdf) | |
+| [Closure Compiler AST Documentation](https://docs.google.com/viewer?url=http%3A%2F%2Fclosure-compiler.googlecode.com%2Ffiles%2Fclosure-compiler-ast.pdf) |  |
 | [SpiderMonkey Parser API](https://developer.mozilla.org/en/SpiderMonkey/Parser_API) | See also reflect.js above. The AST interface specification is succeeded by the ESTree specification effort. |
 | [ESTree Specification](https://github.com/estree/estree) | An effort to better standardize an AST specification based on the original Spidermonkey Parser API. It is used by Acorn, Esprima, and SpiderMonkey’s own parser. This succeeds the original SpiderMonkey Parser API’s AST specification. |
 | [Shift JavaScript AST Specification](https://github.com/shapesecurity/shift-spec) | See this [blog post](http://engineering.shapesecurity.com/2014/12/announcing-shift-javascript-ast.html) with more information |
@@ -525,7 +524,7 @@
 | [rocambole](https://github.com/millermedeiros/rocambole) | Inspired by burrito & falafel, recursively walk and transform EcmaScript AST |
 | [JavaScript types](http://cs.brown.edu/~joe/public/types/types.html) | Lambdajs and flow typing |
 | [SourceMap](https://github.com/mozilla/source-map) | Map JavaScript debugger output to original source |
-| [Zeon](https://github.com/qfox/Zeon) | A static visual JavaScript analyzer / editor.  See also [ZeParser](https://github.com/qfox/ZeParser). |
+| [Zeon](https://github.com/qfox/Zeon) | A static visual JavaScript analyzer / editor. See also [ZeParser](https://github.com/qfox/ZeParser). |
 | [escodegen](https://github.com/Constellation/escodegen) | JavaScript code generator |
 | [esmangle](https://github.com/Constellation/esmangle) | Minifier for Mozilla Parser API AST |
 | [estraverse](https://github.com/estools/estraverse) | ECMAScript traversal functions from esmangle project |
