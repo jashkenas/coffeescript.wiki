@@ -25,7 +25,7 @@ List of languages that compile to JavaScript and many other transpilers
 - [OCaml](#ocaml)
 - [Haskell](#haskell)
 - [Smalltalk](#smalltalk)
-- [C/C++](#c-c--)
+- [C/C++](#cc)
 - [Basic](#basic)
 - [Pascal, Modula, Oberon](#pascal-modula-oberon)
 - [Go](#go)
