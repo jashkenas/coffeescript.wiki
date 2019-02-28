@@ -209,7 +209,7 @@
 | Name | Description |
 | :---- | :---- |
 | [Shen](https://synrc.com/apps/n2o/doc/web/macros.htm) | First and yet smallest Erlang JavaScript Compiler based on Erlang AST. It allows you to translate Elixir, Joxa, [Lol](https://github.com/b0oh/lol) and Erlang programs to JavaScript with erlc. [JavaScript/OTP subset](http://synrc.github.io/shen/). Has node npm package called [erlang-shen-js](https://www.npmjs.org/package/erlang-shen-js). |
-| [LuvvieScript](http://luvv.ie) | A browser-based dom-scripting language that is a strict sub-set of Erlang which is AST-to-AST transpiled to JavaScript ([code](https://github.com/hypernumbers/luvviescript) ) |
+| [LuvvieScript](http://luvv.ie) | A browser-based dom-scripting language that is a strict sub-set of Erlang which is AST-to-AST transpiled to JavaScript ([code](https://github.com/hypernumbers/luvviescript)) |
 | [browserl](http://svahne.github.com/browserl/) | Erlang Emulator written in JavaScript |
 
 ## Elixir
