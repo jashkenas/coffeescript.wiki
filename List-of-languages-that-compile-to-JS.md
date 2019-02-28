@@ -1,3 +1,5 @@
+## TOC
+
 - [CoffeeScript + Family & Friends](#coffeescript---family---friends)
   * [Family (share genes with CoffeeScript)](#family--share-genes-with-coffeescript-)
   * [Friends (philosophically related)](#friends--philosophically-related-)
@@ -155,7 +157,7 @@
 | [jangaroo](http://www.jangaroo.net/home/) | AS3 (ActionScript) to JavaScript. |
 | [Flapjax](http://flapjax-lang.org/) | Event-driven, reactive evaluation. |
 | [jLang](http://jlang.org/) | Adds object oriented syntax, namespaces, operators overriding |
-| [Restrict Mode](http://restrictmode.org/) |  |
+| [Restrict Mode](http://restrictmode.org/) | |
 | [TIScript](http://www.codeproject.com/KB/recipes/TIScript.aspx) | Gentle extension of JavaScript |
 | [Six](https://github.com/matthewrobb/six) | Six is a language super-set of JavaScript that enables new syntactic features from the 6th edition of ECMAScript to be used, through a transpiler, in your scripts today. |
 | [js--](https://github.com/janpaul123/jsdares/tree/master/app/jsmm-applet/jsmm) | JavaScript subset for [interactive/visual programming](http://www.jsdares.com/blindfold). |
@@ -340,8 +342,8 @@
 | [jmacro](http://hackage.haskell.org/package/jmacro) | Quasi-Quoted JS that you can insert Haskell values into (there is also [shakespeare-js](http://hackage.haskell.org/package/shakespeare-js) for that purpose), but also supports a more Haskellish syntactic version of JavaScript. |
 | [lambdascript](https://github.com/aculich/lambdascript) | Compile a subset of Haskell into JS |
 | [YHC](http://www.haskell.org/haskellwiki/Yhc/JavaScript) | (York Haskell Compiler) backend, as above but with YHC core language. |
-| [jshaskell](http://code.google.com/p/jshaskell/) |  |
-| [haste](https://github.com/valderman/haste-compiler) |  |
+| [jshaskell](http://code.google.com/p/jshaskell/) | |
+| [haste](https://github.com/valderman/haste-compiler) | |
 | [fay](https://github.com/faylang/fay/wiki) | A proper subset of Haskell that compiles to JavaScript |
 | [forml](http://texodus.github.io/forml/index.html) | A contemporary programming language intended to approximate the safety of Haskell and the expressiveness of Ruby. |
 
@@ -427,7 +429,7 @@
 | [SCION SCXML](http://scion.scxml.io/) | Tools for W3C [State Chart XML](https://www.w3.org/TR/scxml/), a state machine language. Tools include an SCXML-to-JS compiler and graphical debugger. |
 | [Waterbear](http://waterbearlang.com/) | Tool for making Scratch-inspired block-based languages on the web. Examples include blocks for JavaScript, ProcessingJS, NodeJS, and more. |
 | [Snap](http://snap.berkeley.edu/snapsource/snap.html) | JavaScript of BYOB, which is a fork of [Scratch](http://scratch.mit.edu/) |
-| [ScriptBlocks](http://code.google.com/p/scriptblocks/) |  |
+| [ScriptBlocks](http://code.google.com/p/scriptblocks/) | |
 | [Illumination](http://radicalbreeze.com/) | [Commercial] Visual, cross-platform tool creates apps for Android, iPhone, iPad, Desktops and HTML5 or Flash websites. [The I language](http://blog.radicalbreeze.com/?p=213) underlies the tool. |
 | [JsMaker](http://jsmaker.com/jsmaker/) | Visual JavaScript programming |
 | [Meemoo](http://meemoo.org/) | Flow-based visual programming framework for hackable web apps |
@@ -439,8 +441,8 @@
 
 | Name | Description |
 | :---- | :---- |
-| [sql-parser](https://github.com/forward/sql-parser) |  |
-| [sqld3](https://github.com/steveyen/sqld3) |  |
+| [sql-parser](https://github.com/forward/sql-parser) | |
+| [sqld3](https://github.com/steveyen/sqld3) | |
 | [Alasql](https://github.com/agershun/alasql) | SQL to JavaScript parser and compiler |
 | [sql.js](https://github.com/kripken/sql.js) | SQLite compiled to javascript |
 | [RBQL](https://rbql.org) | SQL-like language that compiles to JavaScript and Python |
@@ -470,11 +472,11 @@
 | [Plaid](http://www.plaid-lang.org) | A gradually-typed, typestate-oriented language designed as a better Java. |
 | [Quixe](https://github.com/erkyrath/quixe) | A Glulx VM interpreter written in JavaScript |
 | [Gnusto](https://github.com/curiousdannii/gnusto) | A Z-Machine VM interpreter written in JavaScript |
-| [Logo Interpreter](http://www.calormen.com/logo/) |  |
+| [Logo Interpreter](http://www.calormen.com/logo/) | |
 | [Reb2Static](https://github.com/jankom/RebToStatic) | Rebol to JavaScript |
 | [RPN](https://github.com/adrusi/rpn) | Interpreter for a language with a Reverse Polish Notation syntax. |
-| [jsForth](http://forthfreak.net/jsforth80x25.html) |  |
-| [wForth](http://solidcoding.blogspot.com/2008/12/wforth-javascript-forth-interpreter.html) |  |
+| [jsForth](http://forthfreak.net/jsforth80x25.html) | |
+| [wForth](http://solidcoding.blogspot.com/2008/12/wforth-javascript-forth-interpreter.html) | |
 | [Agda](http://wiki.portal.chalmers.se/agda/pmwiki.php) | A dependently typed functional programming language and mechanized proof assistant |
 | [XLCC](https://github.com/baxtree/xlcc) | Interpret LCC into JavaScript on node |
 | [SMLtoJs](http://www.smlserver.org/smltojs/) | SML to JavaScript compiler |
@@ -501,17 +503,17 @@
 | Name | Description |
 | :---- | :---- |
 | [Narcissus](https://github.com/mozilla/narcissus/) | Mozilla's experimental JavaScript compiler in JavaScript by Brendan Eich and others. |
-| [CommonJS version in DoctorJS](https://github.com/mozilla/doctorjs/tree/master/lib/jsctags/narcissus) |  |
-| [Jasy: Python port of Narcissus with some enhancements](https://github.com/wpbasti/jasy/tree/master/lib/jasy/parser) |  |
+| [CommonJS version in DoctorJS](https://github.com/mozilla/doctorjs/tree/master/lib/jsctags/narcissus) | |
+| [Jasy: Python port of Narcissus with some enhancements](https://github.com/wpbasti/jasy/tree/master/lib/jasy/parser) | |
 | [PyNarcissus](http://code.google.com/p/pynarcissus/) | Narcissus's parser ported to Python (used in [pyjon](http://code.google.com/p/pyjon/)) |
 | [rbnarcissus](http://code.google.com/p/rbnarcissus/) | Narcissus' parser ported to Ruby. |
 | [Traceur](http://code.google.com/p/traceur-compiler/) | Google's vehicle for JavaScript Language Design Experimentation |
-| [EcmaScript 5 Parser (es-lab)](http://es-lab.googlecode.com/svn/trunk/site/esparser/index.html) |  |
-| [EcmaScript 5 Parser (qfox)](http://esparser.qfox.nl/) |  |
+| [EcmaScript 5 Parser (es-lab)](http://es-lab.googlecode.com/svn/trunk/site/esparser/index.html) | |
+| [EcmaScript 5 Parser (qfox)](http://esparser.qfox.nl/) | |
 | [reflect.js](https://github.com/zaach/reflect.js) | Implementation of Mozilla's (SpiderMonkey) [Parser API](https://developer.mozilla.org/en/SpiderMonkey/Parser_API) in JavaScript |
 | [bdParse](https://github.com/altoviso/bdParse) | A JavaScript LL(1) parser in JavaScript |
 | [parse-js](http://marijnhaverbeke.nl/parse-js/) | Common Lisp JavaScript parser |
-| [ZeParser](https://github.com/qfox/ZeParser) |  |
+| [ZeParser](https://github.com/qfox/ZeParser) | |
 | [Esprima](http://esprima.org) | Educational (but fast) ECMAScript parser with output compatible to [Mozilla Parser API](https://developer.mozilla.org/en/SpiderMonkey/Parser_API) |
 | [js.js](https://github.com/jterrace/js.js) | A JavaScript JavaScript interpreter. Instead of trying to create an interpreter from scratch, SpiderMonkey is compiled into LLVM and then emscripten translates the output into JavaScript. |
 | [sweet.js](http://sweetjs.org/) | Brings hygienic macros to JavaScript. Lets you write extensions to JavaScript that must be invoked by the user. |
@@ -552,7 +554,7 @@
 | Name | Description |
 | :---- | :---- |
 | [WebAssembly](https://www.w3.org/community/webassembly/) | W3C cross-browser collaboration on a new, portable, size- and load-time-efficient format suitable for compilation to the web. |
-| [Closure Compiler AST Documentation](https://docs.google.com/viewer?url=http%3A%2F%2Fclosure-compiler.googlecode.com%2Ffiles%2Fclosure-compiler-ast.pdf) |  |
+| [Closure Compiler AST Documentation](https://docs.google.com/viewer?url=http%3A%2F%2Fclosure-compiler.googlecode.com%2Ffiles%2Fclosure-compiler-ast.pdf) | |
 | [SpiderMonkey Parser API](https://developer.mozilla.org/en/SpiderMonkey/Parser_API) | See also reflect.js above. The AST interface specification is succeeded by the ESTree specification effort. |
 | [ESTree Specification](https://github.com/estree/estree) | An effort to better standardize an AST specification based on the original Spidermonkey Parser API. It is used by Acorn, Esprima, and SpiderMonkey's own parser. This succeeds the original SpiderMonkey Parser API's AST specification. |
 | [Shift JavaScript AST Specification](https://github.com/shapesecurity/shift-spec) | See this [blog post](http://engineering.shapesecurity.com/2014/12/announcing-shift-javascript-ast.html) with more information |
