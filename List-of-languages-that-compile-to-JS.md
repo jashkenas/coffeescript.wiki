@@ -18,7 +18,7 @@ List of languages that compile to JavaScript and many other transpilers
 - [Java/JVM](#javajvm)
 - [Scala](#scala)
 - [C#, F#, .NET related languages](#c-f-net-related-languages)
-- [Lisp, Scheme](#lisp--scheme)
+- [Lisp, Scheme](#lisp-scheme)
   * [Clojure-like](#clojure-like)
   * [Scheme-like](#scheme-like)
   * [Other](#other)
