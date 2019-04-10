@@ -265,7 +265,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [JSIL](https://github.com/kevingadd/JSIL) | MSIL (.NET bytecode) to JavaScript |
 | [Script#](http://scriptsharp.com) | Compiles C# to JS. |
 | [CilJs](https://github.com/markusjohnsson/cil.js) | Translates CIL/MSIL (.NET bytecode) (C#) to JavaScript |
-| [Prefix](http://www.toptensoftware.com/prefix/) | In development |
+| [Prefix](http://www.toptensoftware.com/prefix/) | Defunct |
 | [Blade](https://github.com/vannatech/blade) | Visual Studio add-on for converting C# to JavaScript |
 | [SharpKit](https://github.com/SharpKit/SharpKit) | C# to JavaScript Cross-Compiler |
 | [Saltarelle](http://www.saltarelle-compiler.com/) | C# to JavaScript Compiler. Saltarelle is now part of [Bridge.NET](http://bridge.net/). |
