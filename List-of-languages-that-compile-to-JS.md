@@ -247,6 +247,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [TeaVM](https://github.com/konsoletyper/teavm) | An ahead-of-time transpiler that takes JVM bytecode and produces JavaScript. |
 | [Dragome SDK](http://www.dragome.com/) | Compiles JVM bytecode to Javascript. |
 | [JSweet](http://www.jsweet.org/) | A Java to JavaScript transpiler built on top of TypeScript and giving access to hundreds of JavaScript libraries in Java. |
+| [j2cl](https://github.com/google/j2cl) | Compiles Java to Javascript. |
 
 ## Scala
 
