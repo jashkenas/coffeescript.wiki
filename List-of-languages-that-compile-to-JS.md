@@ -154,7 +154,7 @@ List of languages that compile to JavaScript and many other transpilers
 | Name | Description |
 | :---- | :---- |
 | [ContextJS](https://www.hpi.uni-potsdam.de/hirschfeld/trac/Cop/wiki/ContextJS) | An implementation of [Context-oriented Programming](http://www.hpi.uni-potsdam.de/hirschfeld/cop/) for JavaScript. |
-| [Objective-J](http://en.wikipedia.org/wiki/Objective-J) | Shares with JavaScript the same relationship that Objective-C has with the C programming language: that of being a strict, but small, superset. |
+| [Objective-J](http://www.cappuccino.dev/learn/objective-j.html) | Shares with JavaScript the same relationship that Objective-C has with the C programming language: that of being a strict, but small, superset. |
 | [Mochiscript](https://github.com/jeffsu/mochiscript) | Object-oriented JavaScript with syntactic sugar. Released as a Ruby gem. |
 | [jangaroo](http://www.jangaroo.net/home/) | AS3 (ActionScript) to JavaScript. |
 | [Flapjax](http://flapjax-lang.org/) | Event-driven, reactive evaluation. |
