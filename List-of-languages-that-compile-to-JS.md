@@ -398,13 +398,13 @@ List of languages that compile to JavaScript and many other transpilers
 | :---- | :---- |
 | [Go2js](https://github.com/kless/go2js) | Line-to-line translator from Go to JavaScript. |
 | [GopherJS](https://github.com/gopherjs/gopherjs) | A compiler from Go to JavaScript. |
-| [TARDISgo](https://tardisgo.github.io) | Compile Golang to Haxe (then on to JavaScript, Flash, Java, C++, C#, PHP, Python & Neko) |
+| [TARDISgo](https://tardisgo.github.io) | Compile Golang to Haxe (then on to JavaScript, Flash, Java, C++, C#, PHP, Python, Lua, Neko, HashLink) |
 
 ## Multitarget
 
 | Name | Description |
 | :---- | :---- |
-| [Haxe](http://haxe.org/) | Compiles to several platforms (C++, Flash, JS, Neko, PHP, Java, C#, Python). |
+| [Haxe](https://haxe.org/) | Compiles to several platforms C++, JavaScript, PHP, Java, JVM, C#, Python, Lua, Neko, HashLink (both JIT and C) and Flash/SWF. |
 | [Fantom](http://fantom.org/) | Evolutionary object-oriented language emphasizing succinct and effective APIs (JVM, CLR, JS). |
 | [LZX (Laszlo XML)](http://labs.openlaszlo.org/trunk-nightly/laszlo-explorer/index.html?lzr=swf10#_lzbookmark=Laszlo%20in%2010%20Minutes) | LZX is [OpenLaszlo's](http://www.openlaszlo.org) declarative user interface language, which is compiled into JavaScript 2 as an intermediary format, and further compiled into either JavaScript 1.5 or ActionScript 3. |
 | Clue and jsc | Target multiple runtimes in addition to JavaScript |
