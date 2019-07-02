@@ -232,7 +232,7 @@ List of languages that compile to JavaScript and many other transpilers
 | Name | Description |
 | :---- | :---- |
 | [GWT](http://www.gwtproject.org/) | Google Web Toolkit, compiles Java to JavaScript. |
-| [Java2Script](http://j2s.sourceforge.net/) | Eclipse Java to JavaScript compiler plugin and JavaScript version of SWT. |
+| [Java2Script/SwingJS](https://github.com/BobHanson/java2script) | Eclipse Java to JavaScript compiler plugin and JavaScript version of the Java 8 JVM, with over 2300+ Java8 OpenJDK classes, including gnu.jpdf, gov.nist.jama, java(applet, awt, beans, io, lang, math, net, nio, security, text, util), javax(imageio, net, print, sound, swing, xml), netscape(javascript), org(apache, json, unicode, xml), sun(applet, audio, awt, net, nio, reflect, security, swing, text, util), along with an extensive library of plaf (Plaform Look and Feel) for HTML5; tested successfully on over 400,000 lines of original working Java code, 600 applets and 1000 web pages in multiple projects; nearly complete AWT and Swing implementations; actively developed (since 2012); requires minor Java-compatible code adjustment to handle multithreading and modal dialogs; extensive developer documentation and suppoert; beta  |
 | [j2js](https://github.com/decatur/j2js-compiler) | Java bytecode to JavaScript. |
 | [Strongly-Typed JavaScript (STJS)](http://st-js.github.io/) | JavaScript code generator from Java source. It is built as a Maven plugin. |
 | [BicaJVM](https://github.com/nurv/BicaVM) | JavaScript implementation of JVM. |
