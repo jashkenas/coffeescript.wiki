@@ -471,7 +471,7 @@ List of languages that compile to JavaScript and many other transpilers
 
 | Name | Description |
 | :---- | :---- |
-| [Z] (https://github.com/zlanguage) | An experimental language that is basically JavaScript with nicer syntax. |
+| [Z](https://github.com/zlanguage) | An experimental language that is basically JavaScript with nicer syntax. |
 | [Pyret](https://www.pyret.org/) | A teaching language that runs in the browser. |
 | [Oia](https://github.com/stevedekorte/oia) | A port of Io to JavaScript. |
 | [Plaid](http://www.plaid-lang.org) | A gradually-typed, typestate-oriented language designed as a better Java. |
