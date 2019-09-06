@@ -187,6 +187,7 @@ List of languages that compile to JavaScript and many other transpilers
 
 | Name | Description |
 | :---- | :---- |
+| [Pyodide](https://github.com/iodide-project/pyodide) | CPython, the reference Python implementation, compiled to WASM. Also includes the Python scientific stack.
 | [PYXC-PJ](https://github.com/andrewschaaf/pyxc-pj/) | [CS friend] Python to JS. Can generate a (line/col)-number mappings file. (Dead. Last updated 8 years ago.) |
 | [Pyjamas](http://pyjs.org/) | Python to JS. |
 | [Pyjaco](https://github.com/chrivers/pyjaco) | Python to JavaScript compiler with module support. |
