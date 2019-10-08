@@ -382,6 +382,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [NS Basic/App Studio](http://www.nsbasic.com/app/) | [commercial] Visual Basic-style BASIC to JavaScript compiler. Includes IDE. Targets iOS and Android |
 | [qb.js](http://stevehanov.ca/blog/index.php?id=92/) | An implementation of QBASIC in JavaScript |
 | [Spiderbasic](http://www.spiderbasic.com) | [commercial] SpiderBasic is new web client-side programming language based on established BASIC rules. Its main purpose is to allow development of very complex, windowed based web applications. It provides a large commandset to handle complex and reactive GUI, 2D games, and many more in a coherent manner. |
+| [B4J](https://www.b4x.com/) | [free] the BANano library by Alwaysbusy transpiles B4J (Visual Basic like) code to Javascript.  Possibility to extend with other javascript libraries/web frameworks by creating BANano b4xlib libraries. Allows development of PWA, Websites, Webapps. |
 | Monkey (see below) |
 
 ## Pascal, Modula, Oberon
