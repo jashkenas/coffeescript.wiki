@@ -490,6 +490,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [SMLtoJs](http://www.smlserver.org/smltojs/) | SML to JavaScript compiler |
 | [lua.js](https://github.com/mherkender/lua.js) | Lua parser |
 | [Brozula](https://github.com/creationix/brozula) | Lua bytecode interpreter |
+| [Fengari](https://fengari.io/) | Lua VM in JavaScript |
 | [Pygmy](http://peterolson.github.com/Pygmy/Docs/index.html) | A dynamic language that compiles to JavaScript designed to be readable but concise enough to be competitive in code golf. |
 | [ErlyJS](https://github.com/baryluk/erlyjs) | JavaScript to Erlang compiler |
 | [Topaz](https://github.com/giesse/Project-SnowBall) | Rebol inspired language on top of JavaScript |
