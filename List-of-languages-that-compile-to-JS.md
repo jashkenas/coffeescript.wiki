@@ -483,7 +483,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Logo Interpreter](http://www.calormen.com/logo/) | |
 | [Reb2Static](https://github.com/jankom/RebToStatic) | Rebol to JavaScript |
 | [RPN](https://github.com/adrusi/rpn) | Interpreter for a language with a Reverse Polish Notation syntax. |
-| [jsForth](http://forthfreak.net/jsforth80x25.html) | |
+| [jsForth](https://github.com/brendanator/jsforth) | |
 | [wForth](http://solidcoding.blogspot.com/2008/12/wforth-javascript-forth-interpreter.html) | |
 | [Agda](http://wiki.portal.chalmers.se/agda/pmwiki.php) | A dependently typed functional programming language and mechanized proof assistant |
 | [XLCC](https://github.com/baxtree/xlcc) | Interpret LCC into JavaScript on node |
