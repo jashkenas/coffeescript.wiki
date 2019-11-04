@@ -227,6 +227,7 @@ List of languages that compile to JavaScript and many other transpilers
 | :---- | :---- |
 | [Perlito](https://github.com/fglock/Perlito) | Project to compile Perl 5/6 to JavaScript, Ruby, SBCL, and Go. |
 | [p2js](https://github.com/urandom/p2js) | Perl to JavaScript converter |
+| [perl.js](https://github.com/gfx/perl.js)
 
 ## Java/JVM
 
