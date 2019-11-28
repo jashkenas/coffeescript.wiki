@@ -416,6 +416,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [defrac](https://www.defrac.com/) | Compiles Java bytecode to several platforms (including JavaScript) |
 | [Ć Programming Language](http://cito.sourceforge.net/) | Automatically translated to C, Java, C#, JavaScript, ActionScript, Perl and D. |
 | [Skew](https://github.com/evanw/skew) | A web-first, cross-platform programming language with an optimizing compiler (compiles to JS and C++) |
+| [Chicken Scheme](https://call-cc.org/) | an R5RS & R7RS Scheme that normally compiles to C. The [Spock](http://wiki.call-cc.org/eggref/5/spock) library allows compilation to JavaScript |
 
 ## Tierless languages (produce both client & server)
 
