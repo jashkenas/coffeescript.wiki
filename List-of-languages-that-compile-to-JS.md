@@ -527,7 +527,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Esprima](http://esprima.org) | Educational (but fast) ECMAScript parser with output compatible to [Mozilla Parser API](https://developer.mozilla.org/en/SpiderMonkey/Parser_API) |
 | [js.js](https://github.com/jterrace/js.js) | A JavaScript JavaScript interpreter. Instead of trying to create an interpreter from scratch, SpiderMonkey is compiled into LLVM and then emscripten translates the output into JavaScript. |
 | [sweet.js](http://sweetjs.org/) | Brings hygienic macros to JavaScript. Lets you write extensions to JavaScript that must be invoked by the user. |
-| [smpl.js](http://thatsm.pl) | The first compiler built for the purpose of transpiling first. |
+| [smpl.js](https://github.com/jasuperior/smpl) | The first compiler built for the purpose of transpiling first. |
 | [acorn](https://github.com/marijnh/acorn/) | A small, fast, JavaScript-based JavaScript parser |
 | [Babel](https://babeljs.io/) | Turn your ES6+ code into ES5 friendly code |
 
