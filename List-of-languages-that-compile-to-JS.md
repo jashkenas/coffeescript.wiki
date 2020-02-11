@@ -463,6 +463,14 @@ List of languages that compile to JavaScript and many other transpilers
 | [uniter](https://github.com/asmblah/uniter) | Run PHP code in Node.js or the browser |
 | [php.js](https://github.com/niklasvh/php.js) | PHP VM with JavaScript, allow to run PHP code in Node.js or the browser |
 
+## Lua
+
+| Name | Description |
+| :---- | :---- |
+| [lua.js](https://github.com/mherkender/lua.js) | Lua parser |
+| [Brozula](https://github.com/creationix/brozula) | Lua bytecode interpreter |
+| [Fengari](https://fengari.io/) | Lua VM in JavaScript |
+
 ## Prolog
 
 | Name | Description |
@@ -489,9 +497,6 @@ List of languages that compile to JavaScript and many other transpilers
 | [Agda](http://wiki.portal.chalmers.se/agda/pmwiki.php) | A dependently typed functional programming language and mechanized proof assistant |
 | [XLCC](https://github.com/baxtree/xlcc) | Interpret LCC into JavaScript on node |
 | [SMLtoJs](http://www.smlserver.org/smltojs/) | SML to JavaScript compiler |
-| [lua.js](https://github.com/mherkender/lua.js) | Lua parser |
-| [Brozula](https://github.com/creationix/brozula) | Lua bytecode interpreter |
-| [Fengari](https://fengari.io/) | Lua VM in JavaScript |
 | [Pygmy](http://peterolson.github.com/Pygmy/Docs/index.html) | A dynamic language that compiles to JavaScript designed to be readable but concise enough to be competitive in code golf. |
 | [ErlyJS](https://github.com/baryluk/erlyjs) | JavaScript to Erlang compiler |
 | [Topaz](https://github.com/giesse/Project-SnowBall) | Rebol inspired language on top of JavaScript |
