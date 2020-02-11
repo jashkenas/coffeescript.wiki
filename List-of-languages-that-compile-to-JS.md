@@ -34,6 +34,7 @@ List of languages that compile to JavaScript and many other transpilers
 - [Visual programming tools](#visual-programming-tools)
 - [SQL](#sql)
 - [PHP](#php)
+- [Lua](#lua)
 - [Prolog](#prolog)
 - [Others](#others)
 - [Tools for Compiler Writers](#tools-for-compiler-writers)
