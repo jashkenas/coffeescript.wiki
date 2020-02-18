@@ -75,7 +75,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Kaffeine](https://github.com/weepy/kaffeine) | Enhanced Syntax for JavaScript. |
 | [Moescript](https://github.com/tcdona/moescript) | Indent-based language. The original repository at https://github.com/moescript/moescript is missing. The link is to a surviving fork. |
 | [pogoscript](http://pogoscript.org/) | Language that emphasises readability, handles async control flow nicely, is friendly to domain specific languages and compiles to regular JavaScript |
-| [LispyScript](http://lispyscript.com/) | A JavaScript with Lispy syntax and Macros. *[○](#other "this item appears twice in this list; jump to its other instance")* |
+| [LispyScript](https://github.com/santoshrajan/lispyscript) | A JavaScript with Lispy syntax and Macros. *[○](#other "this item appears twice in this list; jump to its other instance")* |
 | [Hot Cocoa Lisp](https://github.com/olleicua/hcl) | A Lisp-like language that compiles to JavaScript. *[○](#other "this item appears twice in this list; jump to its other instance")* |
 | [Sibilant](https://sibilant.org/) | JavaScript with a lisp. *[○](#other "this item appears twice in this list; jump to its other instance")* |
 | [ki](http://ki-lang.org) | Clojure-like syntax, [mori](http://swannodette.github.io/mori/)'s immutable data structures in a few [sweet.js](http://sweetjs.org) macros. Can be intermixed with JavaScript. *[○](#clojure-like "this item appears twice in this list; jump to its other instance")* |
@@ -323,7 +323,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Parenscript](http://common-lisp.net/project/parenscript/) | Subset of Common Lisp to JS. |
 | [Ralph](https://github.com/turbolent/ralph) | Lisp-1 dialect that compiles to JavaScript, inspired by Dylan |
 | [Oppo](https://github.com/benekastah/oppo) | A JavaScripter's lisp. Inspired by JavaScript, Clojure and CoffeeScript. Compiler built using [Jison](http://zaach.github.com/jison/docs/). |
-| [LispyScript](http://lispyscript.com/) | A JavaScript with Lispy syntax and Macros. *[○](#friends-philosophically-related "this item appears twice in this list; jump to its other instance")* |
+| [LispyScript](https://github.com/santoshrajan/lispyscript) | A JavaScript with Lispy syntax and Macros. *[○](#friends-philosophically-related "this item appears twice in this list; jump to its other instance")* |
 | [Outlet](https://github.com/jlongster/outlet) | A simple Lisp that supports CPS and in-browser stepping debugging, and other things. In development. |
 | [Hot Cocoa Lisp](https://github.com/olleicua/hcl) | A Lisp-like language that compiles to JavaScript. *[○](#friends-philosophically-related "this item appears twice in this list; jump to its other instance")* |
 | [Sibilant](https://sibilant.org/) | JavaScript with a lisp. *[○](#friends-philosophically-related "this item appears twice in this list; jump to its other instance")* |
