@@ -1,0 +1,27 @@
+> This is a living document to assemble product requirements for potential TypeScript output from the CoffeeScript compiler.
+
+If the CoffeeScript compiler were to *output* TypeScript source code, similar to the way it outputs [JSX](https://coffeescript.org/#breaking-changes-jsx-and-the-less-than-and-greater-than-operators) now, what TypeScript syntax should it support?
+
+It’s a separate question what CoffeeScript syntax will be designed to support each TypeScript syntax; for now we just want to create a list of output syntax that we eventually want to support.
+
+### [Type annotations](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html#type-annotations)
+
+```ts
+function greeter(person: string) {}
+
+class Student {
+  fullName: string;
+  constructor(public firstName: string, public middleInitial: string, public lastName: string) {}
+}
+
+let list: Array<number> = [1, 2, 3];
+```
+
+### [Interfaces](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html#interfaces)
+
+```ts
+interface Person {
+  firstName: string;
+  lastName: string;
+}
+```
