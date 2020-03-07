@@ -68,39 +68,39 @@ List of languages that compile to JavaScript and many other transpilers
 
 ### Friends (philosophically related)
 
-| Name | Description |
-| :---- | :---- |
-| [NodeScript](https://github.com/nodescript/nodescript) | JavaScript without the Variable Declarations and Semicolons |
-| [Bizubee](https://github.com/bizubee/bizubee) | The World's Most Intense Programming Language! |
-| [Kaffeine](https://github.com/weepy/kaffeine) | Enhanced Syntax for JavaScript. |
-| [Moescript](https://github.com/tcdona/moescript) | Indent-based language. The original repository at https://github.com/moescript/moescript is missing. The link is to a surviving fork. |
-| [pogoscript](http://pogoscript.org/) | Language that emphasises readability, handles async control flow nicely, is friendly to domain specific languages and compiles to regular JavaScript |
-| [LispyScript](https://github.com/santoshrajan/lispyscript) | A JavaScript with Lispy syntax and Macros. *[○](#other "this item appears twice in this list; jump to its other instance")* |
-| [Hot Cocoa Lisp](https://github.com/olleicua/hcl) | A Lisp-like language that compiles to JavaScript. *[○](#other "this item appears twice in this list; jump to its other instance")* |
-| [Sibilant](https://sibilant.org/) | JavaScript with a lisp. *[○](#other "this item appears twice in this list; jump to its other instance")* |
-| [ki](http://ki-lang.org) | Clojure-like syntax, [mori](http://swannodette.github.io/mori/)'s immutable data structures in a few [sweet.js](http://sweetjs.org) macros. Can be intermixed with JavaScript. *[○](#clojure-like "this item appears twice in this list; jump to its other instance")* |
-| [jisp](http://jisp.io/) | A JS-native and axiomatic Lisp that focuses on the core ideas of code-as-data, S-expressions, and macros, introducing as few new concepts as possible. *[○](#other "this item appears twice in this list; jump to its other instance")* |
-| [Ham](https://github.com/jameskeane/ham-script) | Looks very similar to JavaScript at first, but offers (hopefully) many useful features |
-| [GorillaScript](http://ckknight.github.com/gorillascript/) | Compile-to-JavaScript language designed to empower the user while attempting to prevent some common errors, offers Macros, optional Typing, and asynchronous syntax. |
-| [RedScript](https://github.com/AdamBrodzinski/RedScript) | Ruby-flavored JavaScript. |
-| [Daonode](https://github.com/chaosim/daonode) | Functional logic solver, compiler. |
-| [LiteScript](https://github.com/luciotato/LiteScript) | Literate, highly-readable, type annotated, imperative language that compiles to JavaScript. |
-| [ColaScript](https://github.com/TrigenSoftware/ColaScript) | Similar to Dart, CoffeeScript, Python and PHP |
-| [Taijilang](https://github.com/taijiweb/taijilang) | A customizable and extensible language with dynamic parser and meta language. |
-| [MoonScript](http://moonscript.org/) | MoonScript is a dynamic scripting language that compiles into Lua. The syntax of MoonScript has been heavily inspired by the syntax of CoffeeScript. |
-| [Earl Grey](http://www.earl-grey.io/) | An extensible language with pattern matching, hygienic macros and a syntax similar to Python. |
-| [Khepri](http://khepri-lang.com) | Lightweight language that reworks Javascript's syntax to be better for untyped functional-style programming. |
-| [Spider](https://github.com/alongubkin/spider) | Spider is a programming language that compiles to JavaScript (ES5 and ES6 targets). It takes the best ideas of Go, Swift, Python, C# and CoffeeScript. |
-| [CirruScript](http://script.cirru.org/) | Write JavaScript with indentations and polish notations, similar to S-Expression but with fewer parentheses. |
-| [TLC](https://github.com/michaelchance/tlc) | Tag Line Commands is a inline macro language for calling+formatting javascript/coffeescript/livescript json output into HTML. |
-| [CokeScript](https://github.com/batiste/CokeScript) | Inspired by Python and Ruby that integrates natively with the [Virtual-DOM library](https://github.com/Matt-Esch/virtual-dom) |
-| [imba](http://imba.io/) | Compiles to performant and readable JavaScript |
-| [Cor](http://yosbelms.github.io/cor) | Straightforward language for the Web |
-| [Iode](https://github.com/iode-lang/iode) | A language inspired by Swift |
-| [FutureScript](http://futurescript.org/) | A more radical, but more readable, different new language. |
-| [PearScript](https://github.com/kocisov/pearscript) | Shorthanding JavaScript one more time. |
-| [RamdaScript](https://github.com/yosbelms/ramdascript) | JavaScript in the Ramda way. |
-| [RoyalScript](https://github.com/jweinst1/Royalscript) | A functional language that has loops, types, structs, and much more. |
+| Name | Description | Last commit |
+| :---- | :---- | :---- |
+| [NodeScript](https://github.com/nodescript/nodescript) | JavaScript without the Variable Declarations and Semicolons | 2017-11-01 |
+| [Bizubee](https://github.com/bizubee/bizubee) | The World's Most Intense Programming Language! | 2017-02-08 |
+| [Kaffeine](https://github.com/weepy/kaffeine) | Enhanced Syntax for JavaScript. | 2012-08-21 |
+| [Moescript](https://github.com/tcdona/moescript) | Indent-based language. The original repository at https://github.com/moescript/moescript is missing. The link is to a surviving fork. | 2012-04-14 |
+| [pogoscript](https://github.com/featurist/pogoscript) | Language that emphasises readability, handles async control flow nicely, is friendly to domain specific languages and compiles to regular JavaScript | 2015-08-11 |
+| [LispyScript](https://github.com/santoshrajan/lispyscript) | A JavaScript with Lispy syntax and Macros. *[○](#other "this item appears twice in this list; jump to its other instance")* | 2020-01-28 |
+| [Hot Cocoa Lisp](https://github.com/olleicua/hcl) | A Lisp-like language that compiles to JavaScript. *[○](#other "this item appears twice in this list; jump to its other instance")* | 2015-03-15 |
+| [Sibilant](https://sibilant.org/) | JavaScript with a lisp. *[○](#other "this item appears twice in this list; jump to its other instance")* | 2017-12-20 |
+| [ki](http://ki-lang.org) | Clojure-like syntax, [mori](http://swannodette.github.io/mori/)'s immutable data structures in a few [sweet.js](http://sweetjs.org) macros. Can be intermixed with JavaScript. *[○](#clojure-like "this item appears twice in this list; jump to its other instance")* | 2016-02-06 |
+| [jisp](https://github.com/mitranim/jisp) | A JS-native and axiomatic Lisp that focuses on the core ideas of code-as-data, S-expressions, and macros, introducing as few new concepts as possible. *[○](#other "this item appears twice in this list; jump to its other instance")* | 2015-03-20 |
+| [Ham](https://github.com/jameskeane/ham-script) | Looks very similar to JavaScript at first, but offers (hopefully) many useful features | 2013-05-27 |
+| [GorillaScript](http://ckknight.github.com/gorillascript/) | Compile-to-JavaScript language designed to empower the user while attempting to prevent some common errors, offers Macros, optional Typing, and asynchronous syntax. | 2013-07-16 |
+| [RedScript](https://github.com/AdamBrodzinski/RedScript) | Ruby-flavored JavaScript. | 2018-04-04 |
+| [Daonode](https://github.com/chaosim/daonode) | Functional logic solver, compiler. | 2015-11-26 |
+| [LiteScript](https://github.com/luciotato/LiteScript) | Literate, highly-readable, type annotated, imperative language that compiles to JavaScript. | 2018-06-22 |
+| [ColaScript](https://github.com/TrigenSoftware/ColaScript) | Similar to Dart, CoffeeScript, Python and PHP | 2015-02-03 |
+| [Taijilang](https://github.com/taijiweb/taijilang) | A customizable and extensible language with dynamic parser and meta language. | 2015-11-27 |
+| [MoonScript](http://moonscript.org/) | MoonScript is a dynamic scripting language that compiles into Lua. The syntax of MoonScript has been heavily inspired by the syntax of CoffeeScript. | 2020-02-02 |
+| [Earl Grey](http://www.earl-grey.io/) | An extensible language with pattern matching, hygienic macros and a syntax similar to Python. | 2017-08-14 |
+| [Khepri](https://github.com/mattbierner/khepri) | Lightweight language that reworks Javascript's syntax to be better for untyped functional-style programming. | 2015-05-16 |
+| [Spider](https://github.com/alongubkin/spider) | Spider is a programming language that compiles to JavaScript (ES5 and ES6 targets). It takes the best ideas of Go, Swift, Python, C# and CoffeeScript. | 2017-10-21 |
+| [CirruScript](http://script.cirru.org/) | Write JavaScript with indentations and polish notations, similar to S-Expression but with fewer parentheses. | 2020-01-28 |
+| [TLC](https://github.com/michaelchance/tlc) | Tag Line Commands is a inline macro language for calling+formatting javascript/coffeescript/livescript json output into HTML. | 2015-07-26 |
+| [CokeScript](https://github.com/batiste/CokeScript) | Inspired by Python and Ruby that integrates natively with the [Virtual-DOM library](https://github.com/Matt-Esch/virtual-dom) | 2018-07-05 |
+| [imba](http://imba.io/) | Full-stack programming language for the Web that compiles to performant JavaScript | 2020-02-26 |
+| [Cor](http://yosbelms.github.io/cor) | Straightforward language for the Web | 2016-12-11 |
+| [Iode](https://github.com/iode-lang/iode) | A language inspired by Swift | 2016-03-28 |
+| [FutureScript](http://futurescript.org/) | A more radical, but more readable, different new language. | 2018-12-11 |
+| [PearScript](https://github.com/kocisov/pearscript) | Shorthanding JavaScript one more time. | 2016-01-28 |
+| [RamdaScript](https://github.com/yosbelms/ramdascript) | JavaScript in the Ramda way. | 2018-01-23 |
+| [RoyalScript](https://github.com/jweinst1/Royalscript) | A functional language that has loops, types, structs, and much more. | 2017-03-23 |
 
 ## JavaScript Extensions
 
