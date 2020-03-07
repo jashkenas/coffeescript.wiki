@@ -45,26 +45,26 @@ List of languages that compile to JavaScript and many other transpilers
 
 ## CoffeeScript + Family & Friends
 
-| Name | Description |
-| :---- | :---- |
-| [CoffeeScript](http://coffeescript.org/) | Unfancy JavaScript |
-| [CoffeeScript II: The Wrath of Khan](https://github.com/michaelficarra/CoffeeScriptRedux) | Rewrite of the CS compiler |
+| Name | Description | Last commit |
+| :---- | :---- | :---- |
+| [CoffeeScript](http://coffeescript.org/) | Unfancy JavaScript | 2020-01-31 |
+| [CoffeeScript II: The Wrath of Khan](https://github.com/michaelficarra/CoffeeScriptRedux) | Rewrite of the CS compiler | 2017-04-13 |
 
 ### Family (share genes with CoffeeScript)
 
-| Name | Description |
-| :---- | :---- |
-| [Coco](https://github.com/satyr/coco) | A CoffeeScript dialect that aims to be more radical and practical, also acts as a test bed for features that get imported in CoffeeScript. |
-| [LiveScript](http://livescript.net) | A fork of Coco that is much more compatible with CoffeeScript, more functional, and with more features. |
-| [IcedCoffeeScript](http://maxtaco.github.com/coffee-script/) | A CoffeeScript dialect that adds support for `await` and `defer` keywords which simplify async control flow. |
-| [Parsec CoffeeScript](https://github.com/fab13n/parsec-coffee-script) | CS based on parser combinators. The project's aim is to add static metaprogramming (i.e. macros + syntax extensibility) to Coffee Script (CS), similar to how Metalua adds such features to Lua. The resulting compiler, once merged with the official compiler, should be usable as a drop-in replacement for it. |
-| [Contracts.coffee](https://github.com/disnet/contracts.coffee) | A dialect of CoffeeScript that adds built-in support for contracts. |
-| [Uberscript](https://github.com/jstrachan/coffee-script/blob/master/TypeAnnotations.md) | A CoffeeScript fork that adds type annotations which are compiled to Google closure compiler type annotation comments. |
-| [ToffeeScript](https://github.com/jiangmiao/toffee-script) | A dialect of CoffeeScript that support Asynchronous Syntax and Regexp operator =~ |
-| [Caffeine](https://github.com/ich/caffeine) | A dialect of CoffeeScript that supports packages and classes import, useful for browser applications |
-| [heap.coffee](https://github.com/syg/heap.coffee) | A dialect of CoffeeScript that offers a C-like type system with manual memory management |
-| [EmberScript](http://emberscript.com) | Ember.js-infused CoffeeScript. |
-| [BlackCoffee](https://github.com/paiq/blackcoffee) | CoffeeScript with hygienic macros. See also [#3171](https://github.com/jashkenas/coffeescript/pull/3171) |
+| Name | Description | Last commit |
+| :---- | :---- | :---- |
+| [Coco](https://github.com/satyr/coco) | A CoffeeScript dialect that aims to be more radical and practical, also acts as a test bed for features that get imported in CoffeeScript. | 2014-09-28 |
+| [LiveScript](http://livescript.net) | A fork of Coco that is much more compatible with CoffeeScript, more functional, and with more features. | 2018-11-11 |
+| [IcedCoffeeScript](http://maxtaco.github.com/coffee-script/) | A CoffeeScript dialect that adds support for `await` and `defer` keywords which simplify async control flow. | 2019-11-27 |
+| [Parsec CoffeeScript](https://github.com/fab13n/parsec-coffee-script) | CS based on parser combinators. The project's aim is to add static metaprogramming (i.e. macros + syntax extensibility) to Coffee Script (CS), similar to how Metalua adds such features to Lua. The resulting compiler, once merged with the official compiler, should be usable as a drop-in replacement for it. | 2015-11-18 |
+| [Contracts.coffee](https://github.com/disnet/contracts.coffee) | A dialect of CoffeeScript that adds built-in support for contracts. | 2014-08-08 |
+| [Uberscript](https://github.com/jstrachan/coffee-script/blob/master/TypeAnnotations.md) | A CoffeeScript fork that adds type annotations which are compiled to Google closure compiler type annotation comments. | 2013-09-16 |
+| [ToffeeScript](https://github.com/jiangmiao/toffee-script) | A dialect of CoffeeScript that support Asynchronous Syntax and Regexp operator =~ | 2018-04-02 |
+| [Caffeine](https://github.com/ich/caffeine) | A dialect of CoffeeScript that supports packages and classes import, useful for browser applications | 2013-06-03 |
+| [heap.coffee](https://github.com/syg/heap.coffee) | A dialect of CoffeeScript that offers a C-like type system with manual memory management | 2012-05-13 |
+| [EmberScript](http://emberscript.com) | Ember.js-infused CoffeeScript. | 2015-04-02 |
+| [BlackCoffee](https://github.com/paiq/blackcoffee) | CoffeeScript with hygienic macros. See also [#3171](https://github.com/jashkenas/coffeescript/pull/3171) | 2014-11-28 |
 
 ### Friends (philosophically related)
 
