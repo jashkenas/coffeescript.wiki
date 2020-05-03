@@ -33,10 +33,24 @@ type WindowStates = "open" | "closed" | "minimized";
 type BotId = string | number
 ```
 
-## [Optional Parameters](https://www.typescriptlang.org/docs/handbook/functions.html#optional-and-default-parameters)
+### [Optional Parameters](https://www.typescriptlang.org/docs/handbook/functions.html#optional-and-default-parameters)
 ```ts
 function buildName(firstName: string, lastName?: string) {
   if (lastName) return firstName + " " + lastName;
   else return firstName;
+}
+```
+
+### [Public, private, and protected modifiers](https://www.typescriptlang.org/docs/handbook/classes.html#public-private-and-protected-modifiers)
+```ts
+class Animal {
+  private id: string;
+  protected name: string;
+  public constructor(theName: string) {
+    this.name = theName;
+  }
+  public move(distanceInMeters: number) {
+    console.log(`${this.name} moved ${distanceInMeters}m.`);
+  }
 }
 ```
