@@ -102,3 +102,16 @@ class Cat extends Animal {
   }
 }
 ```
+
+### [Declaration](https://www.typescriptlang.org/docs/handbook/declaration-merging.html#global-augmentation)
+```ts
+declare global {
+  interface Array<T> {
+    toObservable(): Observable<T>;
+  }
+}
+
+Array.prototype.toObservable = function() {
+  ...
+};
+```
