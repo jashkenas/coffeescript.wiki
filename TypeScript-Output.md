@@ -32,3 +32,11 @@ interface Person {
 type WindowStates = "open" | "closed" | "minimized";
 type BotId = string | number
 ```
+
+## [Optional Parameters](https://www.typescriptlang.org/docs/handbook/functions.html#optional-and-default-parameters)
+```ts
+function buildName(firstName: string, lastName?: string) {
+  if (lastName) return firstName + " " + lastName;
+  else return firstName;
+}
+```
