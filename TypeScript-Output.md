@@ -54,3 +54,14 @@ class Animal {
   }
 }
 ```
+
+### [Readonly modifier](https://www.typescriptlang.org/docs/handbook/classes.html#readonly-modifier)
+```ts
+class Octopus {
+  readonly name: string;
+  readonly numberOfLegs: number = 8;
+  constructor(theName: string) {
+    this.name = theName;
+  }
+}
+```
