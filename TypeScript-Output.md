@@ -83,3 +83,22 @@ class Employee {
   }
 }
 ```
+
+### [Abstract Classes](https://www.typescriptlang.org/docs/handbook/classes.html#abstract-classes)
+```ts
+abstract class Animal {
+  abstract makeSound(): void;
+  move(): void {
+    console.log("roaming the earth...");
+  }
+}
+
+class Cat extends Animal {
+  constructor() {
+    super("I'm a cat"); // constructors in derived classes must call super()
+  }
+  makeSound(): void {
+    console.log('Meowwww')
+  }
+}
+```
