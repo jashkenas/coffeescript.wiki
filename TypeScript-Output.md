@@ -66,7 +66,7 @@ class Octopus {
 }
 ```
 
-### [Accessors](https://www.typescriptlang.org/docs/handbook/classes.html#accessors)
+### [Accessors](https://www.typescriptlang.org/docs/handbook/classes.html#accessors) (ES6)
 ```ts
 class Employee {
   private _fullName: string;
