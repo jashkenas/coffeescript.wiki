@@ -25,3 +25,10 @@ interface Person {
   lastName: string;
 }
 ```
+
+### [Composing Types](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html#composing-types)
+
+```ts
+type WindowStates = "open" | "closed" | "minimized";
+type BotId = string | number
+```
