@@ -10,6 +10,8 @@ If you would like to help with CoffeeScript development, or would just like to p
     bin/cake build:full
     bin/coffee <your testing sample code>
 
+For a tool to watch CoffeeScript’s source and rebuild and run the tests on every change, see [geoffreybooth/coffeescript-gulp](https://github.com/geoffreybooth/coffeescript-gulp).
+
 For the full details, read on!
 
 ## 1. Prerequisites
