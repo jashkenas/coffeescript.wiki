@@ -570,7 +570,7 @@ List of languages that compile to JavaScript and many other transpilers
 
 | Name | Description |
 | :---- | :---- |
-| [WebAssembly](https://www.w3.org/community/webassembly/) | W3C cross-browser collaboration on a new, portable, size- and load-time-efficient format suitable for compilation to the web. |
+| [WebAssembly](https://webassembly.org/) | W3C cross-browser collaboration on a new, portable, size- and load-time-efficient format suitable for compilation to the web. |
 | [Closure Compiler AST Documentation](https://docs.google.com/viewer?url=http%3A%2F%2Fclosure-compiler.googlecode.com%2Ffiles%2Fclosure-compiler-ast.pdf) | |
 | [SpiderMonkey Parser API](https://developer.mozilla.org/en/SpiderMonkey/Parser_API) | See also reflect.js above. The AST interface specification is succeeded by the ESTree specification effort. |
 | [ESTree Specification](https://github.com/estree/estree) | An effort to better standardize an AST specification based on the original Spidermonkey Parser API. It is used by Acorn, Esprima, and SpiderMonkey's own parser. This succeeds the original SpiderMonkey Parser API's AST specification. |
