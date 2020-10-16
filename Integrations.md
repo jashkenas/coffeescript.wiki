@@ -1,5 +1,0 @@
-* [Prettier](https://prettier.io) using [prettier-plugin-coffeescript](https://github.com/helixbass/prettier-plugin-coffeescript)
-* [ESLint](https://eslint.org) using [eslint-plugin-coffee](https://github.com/helixbass/eslint-plugin-coffee)
-* [Jest](https://jestjs.io) using [jest-preset-coffeescript](https://github.com/danielbayley/jest-preset-coffeescript)
-* [Gulp](https://gulpjs.com) using [gulp-coffee](https://github.com/gulp-community/gulp-coffee)
-* [Browserify](http://browserify.org) using [coffeeify](https://github.com/jnordberg/coffeeify)
