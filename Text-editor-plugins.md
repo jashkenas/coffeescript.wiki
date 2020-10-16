@@ -76,3 +76,11 @@
   * [coffee-lint](https://atom.io/packages/coffee-lint) — CoffeeScript linter
   * [coffee-compile](https://atom.io/packages/coffee-compile) — Preview/save compiled Javascript in Atom
   * [coffee-refactor](https://atom.io/packages/coffee-refactor) — CoffeeScript refactoring package for Atom
+
+* [VSCode](https://code.visualstudio.com):
+  * [coffeescript-support](https://marketplace.visualstudio.com/items?itemName=yorkxin.coffeescript-support) — CoffeeScript Support for Visual Studio Code
+  * [coffeelinter](https://marketplace.visualstudio.com/items?itemName=lkytal.coffeelinter) — CoffeeScript linter for VS Code
+  * [coffeescript-preview](https://marketplace.visualstudio.com/items?itemName=drewbarrett.vscode-coffeescript-preview) — Provides on demand compilation of CoffeeScript files for inspection
+  * [coffeescript-snippets](https://marketplace.visualstudio.com/items?itemName=diniremix.vscode-coffeescript-snippets) — CoffeeScript snippets for Visual Studio Code
+  * [coffeescript-formatter](https://marketplace.visualstudio.com/items?itemName=prplx.coffeescript-formatter) — CoffeeScript formatter based on coffee-fmt package
+  * [easy-coffeescript](https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-easy-coffeescript) — Compiles CoffeeScript files on save
