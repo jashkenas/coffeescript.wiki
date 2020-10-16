@@ -17,7 +17,11 @@ To stay up-to-date with CoffeeScript, follow [@coffeescript](http://twitter.com/
 * [[Web framework plugins]]
 * [[Build tools]] (for compiling/packaging CoffeeScript)
 * [Literate CoffeeScript to CoffeeScript compiler](https://github.com/derekchiang/LitToCoffee)
-* [[Integrations]]
+* [Prettier](https://prettier.io) integration using [prettier-plugin-coffeescript](https://github.com/helixbass/prettier-plugin-coffeescript)
+* [ESLint](https://eslint.org) integration using [eslint-plugin-coffee](https://github.com/helixbass/eslint-plugin-coffee)
+* [Jest](https://jestjs.io) integration using [jest-preset-coffeescript](https://github.com/danielbayley/jest-preset-coffeescript)
+* [Gulp](https://gulpjs.com) integration using [gulp-coffee](https://github.com/gulp-community/gulp-coffee)
+* [Browserify](http://browserify.org) integration using [coffeeify](https://github.com/jnordberg/coffeeify)
 
 ### Style Guides
 
