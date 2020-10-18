@@ -70,14 +70,14 @@
 
 * [Nodeclipse CoffeeScript Editor (Eclipse)](https://github.com/Nodeclipse/coffeescript-eclipse) is refresh of Adam Schmideg's [coffeescript-eclipse Editor](https://github.com/adamschmideg/coffeescript-eclipse). http://marketplace.eclipse.org/content/nodeclipse-coffeescript-editor or Quick installer is on [Marketplace](http://marketplace.eclipse.org/content/coffeescript-editor-quick-installer). Status: project is looking for owner/contributors
 
-* [Atom](https://atom.io/):
+* [Atom](https://atom.io/) [packages](https://atom.io/packages/search?q=coffeescript):
   * [language-coffee-script](https://atom.io/packages/language-coffee-script) — CoffeeScript language support in Atom
   * [linter-coffeelint](https://atom.io/packages/linter-coffeelint) — Lint CoffeeScript on the fly, using coffeelint
   * [coffee-lint](https://atom.io/packages/coffee-lint) — CoffeeScript linter
   * [coffee-compile](https://atom.io/packages/coffee-compile) — Preview/save compiled Javascript in Atom
   * [coffee-refactor](https://atom.io/packages/coffee-refactor) — CoffeeScript refactoring package for Atom
 
-* [VSCode](https://code.visualstudio.com):
+* [VSCode](https://code.visualstudio.com) [extensions](https://marketplace.visualstudio.com/search?target=VSCode&term=coffeescript):
   * [coffeescript-support](https://marketplace.visualstudio.com/items?itemName=yorkxin.coffeescript-support) — CoffeeScript Support for Visual Studio Code
   * [coffeelinter](https://marketplace.visualstudio.com/items?itemName=lkytal.coffeelinter) — CoffeeScript linter for VS Code
   * [coffeescript-preview](https://marketplace.visualstudio.com/items?itemName=drewbarrett.vscode-coffeescript-preview) — Provides on demand compilation of CoffeeScript files for inspection
