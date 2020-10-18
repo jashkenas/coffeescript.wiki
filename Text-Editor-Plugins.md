@@ -8,7 +8,7 @@
   * [coffee-refactor](https://atom.io/packages/coffee-refactor) — CoffeeScript refactoring package for Atom
   * [source-preview](https://atom.io/packages/source-preview) — Source Preview for Atom (including CoffeeScript)
   * [transpile-js2coffee](https://atom.io/packages/transpile-js2coffee) — Transpile JavaScript to CoffeeScript in Atom with [js2coffee](http://js2.coffee).
-  * [atom-coffeescript-transpiler](https://github.com/danielbayley/atom-coffeescript-transpiler) — Write your Atom packages with CoffeeScript 2 today
+  * [atom-coffeescript-transpiler](https://github.com/danielbayley/atom-coffeescript-transpiler) — Write your Atom packages with CoffeeScript 2
 
 * BBEdit: **pmuellr**'s [CoffeeScript BBEdit Language Module / plist](https://gist.github.com/1004413) - not perfect, but seems to handle most things in an acceptable fashion.
 
