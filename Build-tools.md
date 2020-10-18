@@ -1,16 +1,16 @@
 # CoffeeScript Build Tools
 
-* [Webpack](https://webpack.js.org) using [coffee-loader](https://github.com/webpack-contrib/coffee-loader)
+* [Webpack](https://webpack.js.org) with [coffee-loader](https://github.com/webpack-contrib/coffee-loader)
 
-* [Rollup](https://rollupjs.org) using [rollup-plugin-coffee-script](https://github.com/lautis/rollup-plugin-coffee-script)
+* [Rollup](https://rollupjs.org) with [rollup-plugin-coffee-script](https://github.com/lautis/rollup-plugin-coffee-script)
 
-* [Parcel](https://parceljs.org) using [transformer-coffeescript](https://github.com/parcel-bundler/parcel/tree/v2/packages/transformers/coffeescript)
+* [Parcel](https://parceljs.org) with [transformer-coffeescript](https://github.com/parcel-bundler/parcel/tree/v2/packages/transformers/coffeescript)
 
-* [Browserify](http://browserify.org) using [coffeeify](https://github.com/jnordberg/coffeeify)
+* [Browserify](http://browserify.org) with [coffeeify](https://github.com/jnordberg/coffeeify)
 
-* [Gulp](https://gulpjs.com) using [gulp-coffee](https://github.com/gulp-community/gulp-coffee)
+* [Gulp](https://gulpjs.com) with [gulp-coffee](https://github.com/gulp-community/gulp-coffee)
 
-* [Grunt](https://gruntjs.com) using [grunt-contrib-coffee](https://github.com/gruntjs/grunt-contrib-coffee)
+* [Grunt](https://gruntjs.com) with [grunt-contrib-coffee](https://github.com/gruntjs/grunt-contrib-coffee)
 
 * [Koala](http://koala-app.com) - Koala is a cross-platform GUI application for CoffeeScript, less and sass compilation,Features: run every platform and compile error notification supports.
 
