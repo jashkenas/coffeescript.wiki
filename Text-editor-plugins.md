@@ -9,6 +9,8 @@
   * [source-preview](https://atom.io/packages/source-preview) — Source Preview for Atom (including CoffeeScript)
   * [transpile-js2coffee](https://atom.io/packages/transpile-js2coffee) — Transpile JavaScript to CoffeeScript in Atom with [js2coffee](http://js2.coffee).
 
+* BBEdit: **pmuellr**'s [CoffeeScript BBEdit Language Module / plist](https://gist.github.com/1004413) - not perfect, but seems to handle most things in an acceptable fashion.
+
 * Brewer: **rbrcurtis**'s [Brewer](https://github.com/rbrcurtis/Brewer) project browser based editor uses the ace editor (which cloud9 also uses) to show the compiled JS alongside your coffeescript, much like the coffeescript homepage, and runs a simple nodejs webserver on your machine to provide file manipulation functionality.
 
 * Browser: [Fiddle Salad](http://fiddlesalad.com/) has an online IDE with CoffeeScript syntax highlighting, auto-complete, preview of compiled JS, and a JavaScript to CoffeeScript converter
@@ -20,6 +22,8 @@
   * **parkerl**'s [CoffeeScript.codaplugin](https://github.com/parkerl/CoffeeScript.codaplugin) - Rough support for compiling and running in Coda's preview
 
 * CodeMirror: [coffeescript-codemirror-mode](https://github.com/pickhardt/coffeescript-codemirror-mode)
+
+* Eclipse-Aptana: [provided by Titanium (Aptana) Studio](http://jira.appcelerator.org/browse/APSTUD-2451). For now just syntax coloring and a basic class/method outline.
 
 * Emacs: 
   * **defunkt**'s [CoffeeScript Major Mode](http://github.com/defunkt/coffee-mode) — provides syntax highlighting, indentation support, and some bonus commands.
@@ -47,6 +51,8 @@
 
 * NetBeans: **dstepanov**'s [coffeescript-netbeans](https://github.com/dstepanov/coffeescript-netbeans) - compiles .coffee files without Node.js, advanced syntax highlighting, error checking by background compilation and autocompilation. Support for indentation, formatting and code folding.
 
+* [Nodeclipse CoffeeScript Editor (Eclipse)](https://github.com/Nodeclipse/coffeescript-eclipse) is refresh of Adam Schmideg's [coffeescript-eclipse Editor](https://github.com/adamschmideg/coffeescript-eclipse). http://marketplace.eclipse.org/content/nodeclipse-coffeescript-editor or Quick installer is on [Marketplace](http://marketplace.eclipse.org/content/coffeescript-editor-quick-installer). Status: project is looking for owner/contributors
+
 * Notepad++: **blakmatrix**'s [CoffeeScript_notepad_UDL](https://github.com/blakmatrix/CoffeeScript_notepad_UDL) - provides syntax highlighting.
 
 * Sublime Text 2: **Xavura**'s [CoffeeScript Sublime Plugin](https://github.com/Xavura/CoffeeScript-Sublime-Plugin) Syntax highlighting and checking, commands, shortcuts, snippets, compilation and more.
@@ -71,13 +77,7 @@
 * Visual Studio: 
   * [CoffeeLite](https://github.com/chrisdunelm/CoffeeLite)
   * [Mindscape Web Workbench](http://www.mindscapehq.com/products/web-workbench) - works with CoffeeScript, Sass, and LESS. Free version provides syntax highlighting and compiles CoffeeScript files automatically on save. Pro version adds automatic minification of JavaScript files.
-  * [Web Essentials](http://vswebessentials.com/features/coffeescript) - includes a preview window, compilation, minification, and syntax highlighting. 
-
-* BBEdit: **pmuellr**'s [CoffeeScript BBEdit Language Module / plist](https://gist.github.com/1004413) - not perfect, but seems to handle most things in an acceptable fashion.
-
-* Eclipse-Aptana: [provided by Titanium (Aptana) Studio](http://jira.appcelerator.org/browse/APSTUD-2451). For now just syntax coloring and a basic class/method outline.
-
-* [Nodeclipse CoffeeScript Editor (Eclipse)](https://github.com/Nodeclipse/coffeescript-eclipse) is refresh of Adam Schmideg's [coffeescript-eclipse Editor](https://github.com/adamschmideg/coffeescript-eclipse). http://marketplace.eclipse.org/content/nodeclipse-coffeescript-editor or Quick installer is on [Marketplace](http://marketplace.eclipse.org/content/coffeescript-editor-quick-installer). Status: project is looking for owner/contributors
+  * [Web Essentials](http://vswebessentials.com/features/coffeescript) - includes a preview window, compilation, minification, and syntax highlighting.
 
 * [VSCode](https://code.visualstudio.com) [extensions](https://marketplace.visualstudio.com/search?target=VSCode&term=coffeescript):
   * [coffeescript-support](https://marketplace.visualstudio.com/items?itemName=yorkxin.coffeescript-support) — CoffeeScript Support for Visual Studio Code
