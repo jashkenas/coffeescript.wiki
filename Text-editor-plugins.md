@@ -1,4 +1,4 @@
-# Text editor plugins
+# Text Editor Plugins
 
 * [Atom](https://atom.io/) [packages](https://atom.io/packages/search?q=coffeescript):
   * [language-coffee-script](https://atom.io/packages/language-coffee-script) — CoffeeScript language support in Atom
