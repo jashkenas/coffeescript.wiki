@@ -76,6 +76,8 @@
   * [coffee-lint](https://atom.io/packages/coffee-lint) — CoffeeScript linter
   * [coffee-compile](https://atom.io/packages/coffee-compile) — Preview/save compiled Javascript in Atom
   * [coffee-refactor](https://atom.io/packages/coffee-refactor) — CoffeeScript refactoring package for Atom
+  * [source-preview](https://atom.io/packages/source-preview) — Source Preview for Atom (including CoffeeScript)
+  * [transpile-js2coffee](https://atom.io/packages/transpile-js2coffee) — Transpile JavaScript to CoffeeScript in Atom with [js2coffee](http://js2.coffee).
 
 * [VSCode](https://code.visualstudio.com) [extensions](https://marketplace.visualstudio.com/search?target=VSCode&term=coffeescript):
   * [coffeescript-support](https://marketplace.visualstudio.com/items?itemName=yorkxin.coffeescript-support) — CoffeeScript Support for Visual Studio Code
