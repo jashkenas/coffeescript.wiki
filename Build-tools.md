@@ -1,10 +1,20 @@
-# CoffeeScript build tools
+# CoffeeScript Build Tools
 
-_What should the sorting be for this list? I'm up for alphabetic, though should it arrange by author, or by project name?_
+* [Webpack](https://webpack.js.org) using [coffee-loader](https://github.com/webpack-contrib/coffee-loader)
 
-* [Koala](http://koala-app.com/) - Koala is a cross-platform gui application for coffeescript, less and sass compilation,Features: run every platform and compile error notification supports.
+* [Rollup](https://rollupjs.org) using [rollup-plugin-coffee-script](https://github.com/lautis/rollup-plugin-coffee-script)
 
-* [Brunch](http://brunch.io/) - HTML5 application assembler. One of top-CoffeeScript projects on GitHub. Supports a lot of scripting / style languages, templates etc and libnotify / OS X notifications.
+* [Parcel](https://parceljs.org) using [transformer-coffeescript](https://github.com/parcel-bundler/parcel/tree/v2/packages/transformers/coffeescript)
+
+* [Browserify](http://browserify.org) using [coffeeify](https://github.com/jnordberg/coffeeify)
+
+* [Gulp](https://gulpjs.com) using [gulp-coffee](https://github.com/gulp-community/gulp-coffee)
+
+* [Grunt](https://gruntjs.com) using [grunt-contrib-coffee](https://github.com/gruntjs/grunt-contrib-coffee)
+
+* [Koala](http://koala-app.com) - Koala is a cross-platform GUI application for CoffeeScript, less and sass compilation,Features: run every platform and compile error notification supports.
+
+* [Brunch](http://brunch.io) - HTML5 application assembler. One of top-CoffeeScript projects on GitHub. Supports a lot of scripting / style languages, templates etc and libnotify / OS X notifications.
 
 * **tdreyno**'s [Middleman](https://github.com/middleman/middleman) — a lightweight framework built on Sinatra that serves lives Haml, Sass and CoffeeScript during development, then compiles, concatenates and minifies them for you when you're ready to deploy.
 
