@@ -1,5 +1,14 @@
 # Text editor plugins
 
+* [Atom](https://atom.io/) [packages](https://atom.io/packages/search?q=coffeescript):
+  * [language-coffee-script](https://atom.io/packages/language-coffee-script) — CoffeeScript language support in Atom
+  * [linter-coffeelint](https://atom.io/packages/linter-coffeelint) — Lint CoffeeScript on the fly, using coffeelint
+  * [coffee-lint](https://atom.io/packages/coffee-lint) — CoffeeScript linter
+  * [coffee-compile](https://atom.io/packages/coffee-compile) — Preview/save compiled Javascript in Atom
+  * [coffee-refactor](https://atom.io/packages/coffee-refactor) — CoffeeScript refactoring package for Atom
+  * [source-preview](https://atom.io/packages/source-preview) — Source Preview for Atom (including CoffeeScript)
+  * [transpile-js2coffee](https://atom.io/packages/transpile-js2coffee) — Transpile JavaScript to CoffeeScript in Atom with [js2coffee](http://js2.coffee).
+
 * Brewer: **rbrcurtis**'s [Brewer](https://github.com/rbrcurtis/Brewer) project browser based editor uses the ace editor (which cloud9 also uses) to show the compiled JS alongside your coffeescript, much like the coffeescript homepage, and runs a simple nodejs webserver on your machine to provide file manipulation functionality.
 
 * Browser: [Fiddle Salad](http://fiddlesalad.com/) has an online IDE with CoffeeScript syntax highlighting, auto-complete, preview of compiled JS, and a JavaScript to CoffeeScript converter
@@ -69,15 +78,6 @@
 * Eclipse-Aptana: [provided by Titanium (Aptana) Studio](http://jira.appcelerator.org/browse/APSTUD-2451). For now just syntax coloring and a basic class/method outline.
 
 * [Nodeclipse CoffeeScript Editor (Eclipse)](https://github.com/Nodeclipse/coffeescript-eclipse) is refresh of Adam Schmideg's [coffeescript-eclipse Editor](https://github.com/adamschmideg/coffeescript-eclipse). http://marketplace.eclipse.org/content/nodeclipse-coffeescript-editor or Quick installer is on [Marketplace](http://marketplace.eclipse.org/content/coffeescript-editor-quick-installer). Status: project is looking for owner/contributors
-
-* [Atom](https://atom.io/) [packages](https://atom.io/packages/search?q=coffeescript):
-  * [language-coffee-script](https://atom.io/packages/language-coffee-script) — CoffeeScript language support in Atom
-  * [linter-coffeelint](https://atom.io/packages/linter-coffeelint) — Lint CoffeeScript on the fly, using coffeelint
-  * [coffee-lint](https://atom.io/packages/coffee-lint) — CoffeeScript linter
-  * [coffee-compile](https://atom.io/packages/coffee-compile) — Preview/save compiled Javascript in Atom
-  * [coffee-refactor](https://atom.io/packages/coffee-refactor) — CoffeeScript refactoring package for Atom
-  * [source-preview](https://atom.io/packages/source-preview) — Source Preview for Atom (including CoffeeScript)
-  * [transpile-js2coffee](https://atom.io/packages/transpile-js2coffee) — Transpile JavaScript to CoffeeScript in Atom with [js2coffee](http://js2.coffee).
 
 * [VSCode](https://code.visualstudio.com) [extensions](https://marketplace.visualstudio.com/search?target=VSCode&term=coffeescript):
   * [coffeescript-support](https://marketplace.visualstudio.com/items?itemName=yorkxin.coffeescript-support) — CoffeeScript Support for Visual Studio Code
