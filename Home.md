@@ -15,8 +15,8 @@ To stay up-to-date with CoffeeScript, follow [@coffeescript](http://twitter.com/
 
 * [[Text Editor Plugins]]
 * [[Web Framework Plugins]]
-* [[Linters-and-formatting]]
-* [[Build tools]] (for compiling/packaging CoffeeScript)
+* [[Linters and Formatting]]
+* [[Build Tools]] (for compiling/packaging CoffeeScript)
 * [Literate CoffeeScript to CoffeeScript compiler](https://github.com/derekchiang/LitToCoffee)
 * [js2coffee JavaScript to CoffeeScript compiler](http://js2.coffee)
 * [Jest](https://jestjs.io) test integration using [jest-preset-coffeescript](https://github.com/danielbayley/jest-preset-coffeescript)
