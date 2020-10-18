@@ -22,7 +22,7 @@
 
 * **bevry**'s [DocPad](https://github.com/bevry/docpad) - a language agnostic document management system, which includes built-in support for coffeescript to javascript compilation
 
-* [Coffee Script Project Template](https://github.com/fortes/coffee-script-project-template) - Build system for CoffeeScript projects compiled with Google's Closure Compiler and tested with PhantomJS
+* [CoffeeScript Project Template](https://github.com/fortes/coffee-script-project-template) - Build system for CoffeeScript projects compiled with Google's Closure Compiler and tested with PhantomJS
 
 * **[saucer](https://github.com/jbenet/saucer)** - Project template using: [grunt](http://gruntjs.com) build system, [jasmine](http://pivotal.github.com/jasmine) test framework, [google closure compiler](https://developers.google.com/closure/), and various frontend libs (jquery, underscore, backbone, bootstrap).
 
