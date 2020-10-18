@@ -13,9 +13,9 @@ To stay up-to-date with CoffeeScript, follow [@coffeescript](http://twitter.com/
 
 ### Tools
 
-* [[Text editor plugins]]
-* [[Web framework plugins]]
-* [[Linters-and-Formatting]]
+* [[Text Editor Plugins]]
+* [[Web Framework Plugins]]
+* [[Linters-and-formatting]]
 * [[Build tools]] (for compiling/packaging CoffeeScript)
 * [Literate CoffeeScript to CoffeeScript compiler](https://github.com/derekchiang/LitToCoffee)
 * [js2coffee JavaScript to CoffeeScript compiler](http://js2.coffee)
