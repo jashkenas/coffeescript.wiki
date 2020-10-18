@@ -1,4 +1,10 @@
-# Web Framework Plugins
+# Frameworks and Testing
+
+* [Jest](https://jestjs.io) testing with [jest-preset-coffeescript](https://github.com/danielbayley/jest-preset-coffeescript)
+
+* [Meteor](https://meteor.com) with [coffeescript-compiler](https://atmospherejs.com/meteor/coffeescript-compiler)
+
+* [Ember](https://emberjs.com) with [ember-cli-coffeescript](https://github.com/kimroen/ember-cli-coffeescript)
 
 * Connect: **TrevorBurnham**'s [connect-coffee](http://github.com/TrevorBurnham/connect-coffee) – a [Connect](http://senchalabs.github.com/connect/) middleware that compiles CoffeeScript to JavaScript transparently. Connect is the standard for Node.js web servers, making connect-coffee compatible with [Express](http://expressjs.com/), [Zappa](https://github.com/mauricemach/zappa), and others.
 
