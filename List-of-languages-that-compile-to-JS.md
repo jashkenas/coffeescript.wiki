@@ -132,7 +132,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [PureScript](http://purescript.org) | A small, strongly typed programming language that compiles to JavaScript and C++, featuring extensible records and effects, and type classes. |
 | [Flow](http://flowtype.org) | Static type checker for JavaScript, supports optional types and null checks by Facebook. |
 | [ActionScript](http://royale.apache.org/download/) | With Apache Royale ASJS (formerly FlexJS) - Based on ECMAScript 4, ActionScript provides typing and can be compiled to JavaScript. |
-| [BuckleScript](https://github.com/BuckleScript/bucklescript) | OCaml compiled to readable JavaScript. |
+| [ReScript](https://rescript-lang.org/) | (Formerly BuckleScript) Compiles OCaml, and its syntax extension [Reason](https://reasonml.github.io/), to readable JavaScript, enabling powerful static type-checking, among other features. *[○](#OCaml "this item appears twice in this list; jump to its other instance")* |
 
 ### Synchronous to Asynchronous JavaScript Compilers (CPS)
 
@@ -338,7 +338,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Ocamljs](https://github.com/jaked/ocamljs) | OCaml to JS. |
 | [O'Browser](http://ocsigen.org/obrowser/) | OCaml bytecode interpreter in JS. |
 | [Js_of_ocaml](http://ocsigen.org/js_of_ocaml/) | OCaml bytecode to JS compiler. |
-| [Bucklescript](https://github.com/bloomberg/bucklescript) | OCaml to readable JS |
+| [ReScript](https://rescript-lang.org/) | (Formerly BuckleScript) Compiles OCaml, and its syntax extension [Reason](https://reasonml.github.io/), to readable JavaScript. *[○](#static-typing "this item appears twice in this list; jump to its other instance")* |
 
 ## Haskell
 
