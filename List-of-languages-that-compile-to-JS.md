@@ -306,6 +306,7 @@ List of languages that compile to JavaScript and many other transpilers
 | :---- | :---- |
 | [BiwaScheme](http://www.biwascheme.org/) | Scheme(R6RS) in JavaScript |
 | [Fargo](https://github.com/jcoglan/fargo) | Scheme in JavaScript |
+| [LIPS](https://lips.js.org/) | Scheme (R7RS) in JavaScript |
 | [Moby Scheme](https://github.com/dyoo/moby-scheme) | A Scheme running in JS. |
 | [nconc](https://github.com/patrickdlogan/nconc) | Scheme interpreter in JavaScript with stack-friendly tail calls and full call/cc |
 | [Scheje](http://github.com/turbopape/scheje) | A Little Scheme on Top of Clojure - compiles on Node.js and the Browser. |
