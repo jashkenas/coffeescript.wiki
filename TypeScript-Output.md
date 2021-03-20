@@ -17,6 +17,14 @@ class Student {
 let list: Array<number> = [1, 2, 3];
 ```
 
+### [Type Predicates](https://www.typescriptlang.org/docs/handbook/2/narrowing.html#using-type-predicates)
+
+```ts
+function isFish(pet: Fish | Bird): pet is Fish {
+  return (pet as Fish).swim !== undefined;
+}
+```
+
 ### [Interfaces](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html#interfaces)
 
 ```ts
