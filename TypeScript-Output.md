@@ -4,7 +4,7 @@ If the CoffeeScript compiler were to *output* TypeScript source code, similar to
 
 It’s a separate question what CoffeeScript syntax will be designed to support each TypeScript syntax; for now we just want to create a list of output syntax that we eventually want to support.
 
-### [Type annotations](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html#type-annotations)
+### [Type Annotations](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html#type-annotations)
 
 ```ts
 function greeter(person: string) {}
@@ -15,6 +15,13 @@ class Student {
 }
 
 let list: Array<number> = [1, 2, 3];
+```
+
+### [Type Assertions](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions)
+
+```ts
+const myCanvas = document.getElementById("main_canvas") as HTMLCanvasElement;
+const myCanvas = <HTMLCanvasElement>document.getElementById("main_canvas");
 ```
 
 ### [Type Predicates](https://www.typescriptlang.org/docs/handbook/2/narrowing.html#using-type-predicates)
