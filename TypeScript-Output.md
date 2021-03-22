@@ -40,6 +40,14 @@ function isFish(pet: Fish | Bird): pet is Fish {
 }
 ```
 
+### [Generic Functions](https://www.typescriptlang.org/docs/handbook/2/functions.html#generic-functions
+
+```ts
+function firstElement<Type>(arr: Type[]): Type {
+  return arr[0];
+}
+```
+
 ### [Interfaces](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html#interfaces)
 
 ```ts
