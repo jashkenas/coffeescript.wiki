@@ -24,6 +24,14 @@ const myCanvas = document.getElementById("main_canvas") as HTMLCanvasElement;
 const myCanvas = <HTMLCanvasElement>document.getElementById("main_canvas");
 ```
 
+### [Nonnull assertion](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#non-null-assertion-operator-postfix-)
+```ts
+function liveDangerously(x?: number | undefined) {
+  // No error
+  console.log(x!.toFixed());
+}
+```
+
 ### [Type Predicates](https://www.typescriptlang.org/docs/handbook/2/narrowing.html#using-type-predicates)
 
 ```ts
@@ -46,6 +54,14 @@ interface Person {
 ```ts
 type WindowStates = "open" | "closed" | "minimized";
 type BotId = string | number
+```
+
+### [Enum](https://www.typescriptlang.org/docs/handbook/enums.html)
+```ts
+enum BooleanLikeHeterogeneousEnum {
+  No = 0,
+  Yes = "YES",
+}
 ```
 
 ### [Optional Parameters](https://www.typescriptlang.org/docs/handbook/functions.html#optional-and-default-parameters)
