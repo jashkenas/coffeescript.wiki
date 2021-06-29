@@ -298,6 +298,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [wisp](https://github.com/Gozala/wisp) | A homoiconic JavaScript dialect with Clojure syntax, S-expressions and macros. Aims to be rich subset of Clojure(Script) that seamlessly interops with both Clojure(Script) and JavaScript. *[○](#friends-philosophically-related "this item appears twice in this list; jump to its other instance")* |
 | [Scriptjure](https://github.com/arohner/scriptjure) | Library for generating JavaScript from Clojure forms. |
 | [ki](http://ki-lang.org) | Clojure-like syntax, [mori](http://swannodette.github.io/mori/)'s immutable data structures in a few [sweet.js](http://sweetjs.org) macros. Can be intermixed with JavaScript. *[○](#friends-philosophically-related "this item appears twice in this list; jump to its other instance")* |
+| [Calcit-js](https://github.com/calcit-lang/calcit_runner.rs) | A JavaScript code generator sharing ClojureScript semantics, featured macros, immutable data, and prefix notations. However, it relies on indentation-based syntax from Cirru(Script). |
 
 ### Scheme-like
 
