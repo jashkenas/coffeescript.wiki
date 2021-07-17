@@ -56,7 +56,7 @@ List of languages that compile to JavaScript and many other transpilers
 | :---- | :---- | :---- |
 | [Coco](https://github.com/satyr/coco) | A CoffeeScript dialect that aims to be more radical and practical, also acts as a test bed for features that get imported in CoffeeScript. | 2014-09-28 |
 | [LiveScript](http://livescript.net) | A fork of Coco that is much more compatible with CoffeeScript, more functional, and with more features. | 2018-11-11 |
-| [IcedCoffeeScript](http://maxtaco.github.com/coffee-script/) | A CoffeeScript dialect that adds support for `await` and `defer` keywords which simplify async control flow. | 2019-11-27 |
+| [IcedCoffeeScript](http://maxtaco.github.io/coffee-script/) | A CoffeeScript dialect that adds support for `await` and `defer` keywords which simplify async control flow. | 2019-11-27 |
 | [Parsec CoffeeScript](https://github.com/fab13n/parsec-coffee-script) | CS based on parser combinators. The project's aim is to add static metaprogramming (i.e. macros + syntax extensibility) to Coffee Script (CS), similar to how Metalua adds such features to Lua. The resulting compiler, once merged with the official compiler, should be usable as a drop-in replacement for it. | 2015-11-18 |
 | [Contracts.coffee](https://github.com/disnet/contracts.coffee) | A dialect of CoffeeScript that adds built-in support for contracts. | 2014-08-08 |
 | [Uberscript](https://github.com/jstrachan/coffee-script/blob/master/TypeAnnotations.md) | A CoffeeScript fork that adds type annotations which are compiled to Google closure compiler type annotation comments. | 2013-09-16 |
