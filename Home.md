@@ -13,10 +13,10 @@ To stay up-to-date with CoffeeScript, follow [@coffeescript](http://twitter.com/
 
 ### Tools
 
-* [[Text Editor Plugins]]
-* [[Linters and Formatting]]
-* [[Frameworks and Testing]]
-* [[Build Tools]] (for compiling/packaging CoffeeScript)
+* [Text Editor Plugins](https://github.com/jashkenas/coffeescript/wiki/%5BIntegrations%5D-Code-Editors)
+* [Linters and Formatting](https://github.com/jashkenas/coffeescript/wiki/%5BIntegrations%5D-Linters-and-Formatting)
+* [Frameworks](https://github.com/jashkenas/coffeescript/wiki/%5BIntegrations%5D-Frameworks)
+* [Build Tools](https://github.com/jashkenas/coffeescript/wiki/%5BIntegrations%5D-Build-Tools)
 * [Literate CoffeeScript to CoffeeScript compiler](https://github.com/derekchiang/LitToCoffee)
 * [js2coffee JavaScript to CoffeeScript compiler](http://js2.coffee)
 
