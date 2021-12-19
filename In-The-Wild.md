@@ -42,7 +42,7 @@
 
 [Koding](https://kodingen.com/w/2012/01/16/the-new-koding-private-beta-has-begun) – Cloud Development Environment with PHP/Ruby/Perl/Python support. (Coming version is 100% coffee + node.js)
 
-[LunchBox Sessions](https://www.lunchboxsessions.com) — Simulations for learning about complex electro-mechanical systems. All frontend / simulation / animation is built from scratch with CoffeeScript.
+[LunchBox Sessions](https://www.lunchboxsessions.com) — Simulations for learning about complex electro-mechanical systems.
 
 [Newebe](http://newebe.org) – Distributed social network.
 
