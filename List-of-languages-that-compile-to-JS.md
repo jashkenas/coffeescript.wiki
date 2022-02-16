@@ -331,6 +331,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Sibilant](https://sibilant.org/) | JavaScript with a lisp. *[○](#friends-philosophically-related "this item appears twice in this list; jump to its other instance")* |
 | [jisp](http://jisp.io/) | A JS-native and axiomatic Lisp that focuses on the core ideas of code-as-data, S-expressions, and macros, introducing as few new concepts as possible. *[○](#friends-philosophically-related "this item appears twice in this list; jump to its other instance")* |
 | [JSCL](https://github.com/jscl-project/jscl) | A Lisp-to-Javascript compiler bootstrapped from Common Lisp |
+| [Lux](https://github.com/LuxLang/lux) | Statically typed, functional Lisp with an ML-like module system |
 
 ## OCaml
 
