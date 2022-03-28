@@ -85,3 +85,4 @@
   * [coffeescript-snippets](https://marketplace.visualstudio.com/items?itemName=diniremix.vscode-coffeescript-snippets) — CoffeeScript snippets for Visual Studio Code
   * [coffeescript-formatter](https://marketplace.visualstudio.com/items?itemName=prplx.coffeescript-formatter) — CoffeeScript formatter based on coffee-fmt package
   * [easy-coffeescript](https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-easy-coffeescript) — Compiles CoffeeScript files on save
+  * [coffeesense](https://marketplace.visualstudio.com/items?itemName=phil294.coffeesense) — IntelliSense for CoffeeScript (LSP)
