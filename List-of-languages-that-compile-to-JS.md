@@ -70,7 +70,7 @@ List of languages that compile to JavaScript and many other transpilers
 
 | Name | Description | Last commit |
 | :---- | :---- | :---- |
-| [NodeScript](https://github.com/nodescript/nodescript) | JavaScript without the Variable Declarations and Semicolons | 2017-11-01 |
+| [NodeScript](https://github.com/gdg/nodescript) | JavaScript without the Variable Declarations and Semicolons | 2017-11-01 |
 | [Bizubee](https://github.com/bizubee/bizubee) | The World's Most Intense Programming Language! | 2017-02-08 |
 | [Kaffeine](https://github.com/weepy/kaffeine) | Enhanced Syntax for JavaScript. | 2012-08-21 |
 | [Moescript](https://github.com/tcdona/moescript) | Indent-based language. The original repository at https://github.com/moescript/moescript is missing. The link is to a surviving fork. | 2012-04-14 |
