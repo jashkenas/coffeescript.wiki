@@ -34,3 +34,4 @@ To stay up-to-date with CoffeeScript, follow [@coffeescript](http://twitter.com/
 * [Compiling, Concatenating and Setting Up Build Tools Using cake](https://github.com/jashkenas/coffeescript/wiki/%5BHowTo%5D-Compiling-and-Setting-Up-Build-Tools)
 * [Nodetuts in Coffeescript](http://jaigouk.com/blog/2011/07/07/intro/)
 * [Hacking on the CoffeeScript compiler](https://github.com/jashkenas/coffeescript/wiki/%5BHowTo%5D-Hacking-on-the-CoffeeScript-Compiler)
+* [How to create programming language that compiles to JavaScript](https://hackernoon.com/creating-your-own-javascript-based-programming-language-has-never-been-easier-wju33by)
