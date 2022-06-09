@@ -374,7 +374,7 @@ List of languages that compile to JavaScript and many other transpilers
 | :---- | :---- |
 | [Emscripten](http://emscripten.org/) | LLVM to JavaScript compiler. LLVM is "an aggressive open-source compiler for C and C++," as well as other languages. |
 | [Cheerp](http://leaningtech.com/cheerp/) | (formerly Duetto) "compiles C++ applications to binary code and JavaScript. Based and integrated into the LLVM/clang infrastructure" |
-| [maja](http://lethalman.hostei.com/maja/index.html) | Vala (gobject) to JavaScript |
+| [maja](https://github.com/lethalman/maja) | Vala (gobject) to JavaScript |
 | [Clue](http://cluecc.sourceforge.net/) | C language compiler to different runtimes (Lua, JS, Perl 5, C, Java, CL). |
 | [LLJS](http://lljs.org/) | Typed dialect of JavaScript that offers a C-like type system with manual memory management |
 | [Mandreel](http://mandreel.com/) | Can convert C++ and Objective-C applications based on OpenGL ES to JavaScript or Action Script 3 web application. |
