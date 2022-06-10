@@ -65,6 +65,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [heap.coffee](https://github.com/syg/heap.coffee) | A dialect of CoffeeScript that offers a C-like type system with manual memory management | 2012-05-13 |
 | [EmberScript](http://emberscript.com) | Ember.js-infused CoffeeScript. | 2015-04-02 |
 | [BlackCoffee](https://github.com/paiq/blackcoffee) | CoffeeScript with hygienic macros. See also [#3171](https://github.com/jashkenas/coffeescript/pull/3171) | 2014-11-28 |
+| [Storymatic](https://storymatic.zsnout.com) | A dialect of CoffeeScript rewritten from scratch to support typed languages. | 2022-06-04 |
 
 ### Friends (philosophically related)
 
