@@ -516,6 +516,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [L2](https://github.com/gjmcn/L2) | A simple, table-based language for data analysis |
 | [YoptaScript](https://github.com/samgozman/YoptaScript) | Language for gopniks (post-Soviet aggressive young lower-class suburban male dwellers coming from families of poor education and income) |
 | [GLSL-Transpiler](https://github.com/stackgl/glsl-transpiler) | Compile GLSL to JavaScript |
+| [Kind](https://github.com/Kindelia/Kind) | Dependently-typed, functional programming and proof language. |
 
 ## Tools for Compiler Writers
 
