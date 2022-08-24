@@ -199,7 +199,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [PyvaScript](http://www.allbuttonspressed.com/blog/django/2010/07/PyvaScript-Pythonic-syntax-for-your-browser) | Python-like syntax to JavaScript. |
 | [RapydScript](https://github.com/atsepkov/RapydScript) | JavaScript with a Pythonic syntax. |
 | [Bulbul](https://github.com/ahmedaliadeel/bulbul) | Python3 to JavaScript/ES6/ES7 compiler. Apparently the only Python-to-JS compiler intended to provide support for AngularJS, React, Aurelia and other modern JS libs. |
-| [Brython](https://github.com/brython-dev/brython) | Browser Python. Embed Python 3 in <script type="text/python"> |
+| [Brython](https://github.com/brython-dev/brython) | Browser Python. Embed Python 3 in \<script type="text/python"> |
 | [PythonScript](http://apppyjs.appspot.com/) | Python-like compiled to JavaScript |
 | [pythonscript](https://github.com/DenerosArmy/pythonscript) | Python compiled to readable JavaScript using the AST. (proof of concept) |
 | [Rusthon](https://github.com/rusthon/Rusthon) | Integrates several python to js methods into one project. Very Active. Not only for JS & Py, but also Go, C, Nim, etc. |
