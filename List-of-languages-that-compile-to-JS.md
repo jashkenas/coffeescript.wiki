@@ -83,7 +83,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [jisp](https://github.com/mitranim/jisp) | A JS-native and axiomatic Lisp that focuses on the core ideas of code-as-data, S-expressions, and macros, introducing as few new concepts as possible. *[○](#other "this item appears twice in this list; jump to its other instance")* | 2015-03-20 |
 | [Ham](https://github.com/jameskeane/ham-script) | Looks very similar to JavaScript at first, but offers (hopefully) many useful features | 2013-05-27 |
 | [GorillaScript](http://ckknight.github.com/gorillascript/) | Compile-to-JavaScript language designed to empower the user while attempting to prevent some common errors, offers Macros, optional Typing, and asynchronous syntax. | 2013-07-16 |
-| [RedScript](https://github.com/AdamBrodzinski/RedScript) | An Elixir-flavored JavaScript. | 2018-04-04 |
+| [RedScript](https://github.com/AdamBrodzinski/RedScript) | Elixir-flavored JavaScript. | 2018-04-04 |
 | [Daonode](https://github.com/chaosim/daonode) | Functional logic solver, compiler. | 2015-11-26 |
 | [LiteScript](https://github.com/luciotato/LiteScript) | Literate, highly-readable, type annotated, imperative language that compiles to JavaScript. | 2018-06-22 |
 | [ColaScript](https://github.com/TrigenSoftware/ColaScript) | Similar to Dart, CoffeeScript, Python and PHP | 2015-02-03 |
