@@ -160,7 +160,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Mochiscript](https://github.com/jeffsu/mochiscript) | Object-oriented JavaScript with syntactic sugar. Released as a Ruby gem. |
 | [jangaroo](http://www.jangaroo.net/home/) | AS3 (ActionScript) to JavaScript. |
 | [Flapjax](http://flapjax-lang.org/) | Event-driven, reactive evaluation. |
-| [jLang](http://jlang.org/) | Adds object oriented syntax, namespaces, operators overriding |
+| [jLang](https://github.com/jmbrito01/jlang) | Adds object oriented syntax, namespaces, operators overriding |
 | [Restrict Mode](http://restrictmode.org/) | |
 | [TIScript](http://www.codeproject.com/KB/recipes/TIScript.aspx) | Gentle extension of JavaScript |
 | [Six](https://github.com/matthewrobb/six) | Six is a language super-set of JavaScript that enables new syntactic features from the 6th edition of ECMAScript to be used, through a transpiler, in your scripts today. |
