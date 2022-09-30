@@ -202,7 +202,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Brython](https://github.com/brython-dev/brython) | Browser Python. Embed Python 3 in \<script type="text/python"> |
 | [PythonScript](http://apppyjs.appspot.com/) | Python-like compiled to JavaScript |
 | [pythonscript](https://github.com/DenerosArmy/pythonscript) | Python compiled to readable JavaScript using the AST. (proof of concept) |
-| [Rusthon](https://github.com/rusthon/Rusthon) | Integrates several python to js methods into one project. Very Active. Not only for JS & Py, but also Go, C, Nim, etc. |
+| [Rusthon](https://github.com/rusthon/Rusthon) | Integrates several python to js methods into one project. ~~Very Active.~~ Dead since 2016. Not only for JS & Py, but also Go, C, Nim, etc. |
 | [PyPyJS](https://github.com/pypyjs/pypyjs) | PyPy. Compiled into JavaScript using Emscripten. JIT-compiling to JavaScript at runtime. |
 | [Batavia](https://github.com/pybee/batavia) | Run Python bytecode in the browser |
 | [Transcrypt](http://www.transcrypt.org) | New Python 3.5 to JavaScript transpiler. Supports multiple inheritance, bound function assignment, selective operator overloading, highly readable JS output, sourcemaps, small downloads, fast execution using call memoizing. Integrated with closure compiler / minifier, optional static checker and fabric.js graphics lib for HTML5 canvas. |
