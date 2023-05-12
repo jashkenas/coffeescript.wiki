@@ -325,6 +325,7 @@ List of languages that compile to JavaScript and many other transpilers
 
 | Name | Description |
 | :---- | :---- |
+| [Bait](https://github.com/tiabeast/bait) | Compiled general purpose programming language with a simple syntax for building reliable software. The current main backend compiles to JavaScript. |
 | [eslisp](https://github.com/anko/eslisp) | An S-expression syntax for ECMAScript/JavaScript, with Lisp-like hygienic macros that are just JS functions. Aims to be very close to JS, and highly experimental. |
 | [EdgeLisp](https://github.com/manuel/edgelisp) | A Lisp in the tradition of Common Lisp |
 | [Parenscript](http://common-lisp.net/project/parenscript/) | Subset of Common Lisp to JS. |
