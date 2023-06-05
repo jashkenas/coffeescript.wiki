@@ -255,6 +255,8 @@ List of languages that compile to JavaScript and many other transpilers
 | [JSweet](http://www.jsweet.org/) | A Java to JavaScript transpiler built on top of TypeScript and giving access to hundreds of JavaScript libraries in Java. |
 | [j2cl](https://github.com/google/j2cl) | Compiles Java to Javascript. |
 | [CheerpJ](https://github.com/leaningtech/cheerpj-meta) | convert Java bytecode to WebAssembly and JavaScript |
+| [Bytecoder](https://github.com/mirkosertic/Bytecoder) | Framework to interpret and transpile JVM bytecode to JavaScript, OpenCL or WebAssembly. |
+| [JWebAssembly](https://github.com/i-net-software/JWebAssembly) | Java bytecode to WebAssembly compiler (note: you then could use [binaryen](https://github.com/WebAssembly/binaryen)'s wasm2js to compile WebAssembly to JavaScript.) |
 | [Online-IDE](https://github.com/martin-pabst/Online-IDE) | A java-like programming language with IDE for computer-science-education that runs inside any browser |
 
 ## Scala
