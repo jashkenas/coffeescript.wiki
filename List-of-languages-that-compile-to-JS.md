@@ -14,6 +14,7 @@ List of languages that compile to JavaScript and many other transpilers
 - [Python](#python)
 - [Erlang](#erlang)
 - [Elixir](#elixir)
+- [Gleam](#gleam)
 - [Perl](#perl)
 - [Java/JVM](#javajvm)
 - [Scala](#scala)
@@ -224,6 +225,12 @@ List of languages that compile to JavaScript and many other transpilers
 | Name | Description |
 | :---- | :---- |
 | [ElixirScript](https://github.com/bryanjos/elixirscript) | Converts Elixir AST to JavaScript AST to JavaScript code. |
+
+## Gleam
+
+| Name | Description |
+| :---- | :---- |
+| [GleamJavaScript](https://gleam.run/frequently-asked-questions/#what-does-gleam-compile-to) | Gleam compiles to Erlang or JavaScript. |
 
 ## Perl
 
