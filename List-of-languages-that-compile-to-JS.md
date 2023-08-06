@@ -432,7 +432,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Nim](http://nim-lang.org) | Compiles to C, C++, Objective-C, and JavaScript |
 | [Monkey](http://www.monkey-x.com/) | A Basic-like programming language that compiles to several platforms (JavaScript, ActionScript 3, C++, Java, C#). The main application/game framework is [commercial]. |
 | [defrac](https://www.defrac.com/) | Compiles Java bytecode to several platforms (including JavaScript) |
-| [Ć Programming Language](https://github.com/pfusik/cito) | Automatically translated to C, C++, C#, Java, JavaScript, Python, Swift and OpenCL. |
+| [Fusion](https://fusion-lang.org) | Transpiles to C, C++, C#, D, Java, JavaScript, Python, Swift, TypeScript and OpenCL. |
 | [Skew](https://github.com/evanw/skew) | A web-first, cross-platform programming language with an optimizing compiler (compiles to JS and C++) |
 | [Chicken Scheme](https://call-cc.org/) | an R5RS & R7RS Scheme that normally compiles to C. The [Spock](http://wiki.call-cc.org/eggref/5/spock) library allows compilation to JavaScript |
 
