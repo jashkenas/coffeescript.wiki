@@ -286,7 +286,6 @@ List of languages that compile to JavaScript and many other transpilers
 | [Prefix](http://www.toptensoftware.com/prefix/) | Defunct |
 | [Blade](https://github.com/vannatech/blade) | Visual Studio add-on for converting C# to JavaScript |
 | [SharpKit](https://github.com/SharpKit/SharpKit) | C# to JavaScript Cross-Compiler |
-| [Saltarelle](http://www.saltarelle-compiler.com/) | C# to JavaScript Compiler. Saltarelle is now part of [Bridge.NET](http://bridge.net/). |
 | [FunScript](https://github.com/ZachBray/FunScript/) | F# to JavaScript compiler with JQuery etc. mappings through a TypeScript type provider |
 | [Pit](https://github.com/tpetricek/pitfw) | F# to JavaScript compiler |
 | [WebSharper](http://www.websharper.com/) | Lets you compile F# to JS. |
@@ -296,7 +295,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [DotNetWebToolkit](https://github.com/chrisdunelm/DotNetWebToolkit) | Toolkit providing a .NET CIL to JavaScript transcoder and Visual Studio project/debugging integration |
 | [Netjs](https://github.com/praeclarum/Netjs) | .NET to TypeScript and JavaScript compiler. It uses multiple stages to produce JavaScript for your web apps. |
 | [WootzJs](https://github.com/kswoll/WootzJs) | C# to Javascript cross-compiler built on top of Microsoft Roslyn, which handles the complex process of converting your C# code into syntax trees with symbol information |
-| [Bridge.NET](http://bridge.net/) | Open Source C#-to-JavaScript compiler using [Microsoft Roslyn](https://github.com/dotnet/roslyn). Includes support for jQuery + many other frameworks. Developed and well supported by a professional team. Try online at [Deck.NET](http://deck.net). |
+| [h5](http://h5.rocks/) | Open Source C#-to-JavaScript compiler using [Microsoft Roslyn](https://github.com/dotnet/roslyn). Maintained fork from the original Bridge.NET. |
 | [Fable](https://github.com/fsprojects/Fable) | F# to JavaScript Compiler |
 
 ## Lisp, Scheme
