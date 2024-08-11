@@ -250,7 +250,6 @@ List of languages that compile to JavaScript and many other transpilers
 | [Strongly-Typed JavaScript (STJS)](http://st-js.github.io/) | JavaScript code generator from Java source. It is built as a Maven plugin. |
 | [BicaJVM](https://github.com/nurv/BicaVM) | JavaScript implementation of JVM. |
 | [Doppio](http://int3.github.com/doppio/about.html) | JVM interpreter on CoffeeScript. |
-| [Processing.js](http://processingjs.org/) | A Java-based visualization language that interprets to JavaScript. |
 | [Kotlin](http://kotlinlang.org) | Statically typed programming language targeting the JVM and JavaScript. |
 | [Ceylon](http://ceylon-lang.org/) | A modular static-typed JVM language compilable to JavaScript. |
 | [GrooScript](http://grooscript.org/) | A framework to convert Groovy code to JavaScript. |
