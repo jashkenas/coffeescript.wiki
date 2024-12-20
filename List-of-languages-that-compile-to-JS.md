@@ -67,7 +67,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [EmberScript](http://emberscript.com) | Ember.js-infused CoffeeScript. | 2015-04-02 |
 | [BlackCoffee](https://github.com/paiq/blackcoffee) | CoffeeScript with hygienic macros. See also [#3171](https://github.com/jashkenas/coffeescript/pull/3171) | 2014-11-28 |
 | [Storymatic](https://storymatic.zsnout.com) | A dialect of CoffeeScript rewritten from scratch to support typed languages. | 2022-06-04 |
-| [Civet](https://civet.dev/) | Written from scratch, aims to be 97+% compatible with existing CoffeeScript2 (via compiler pragmas) while also being 99% TS compatible. | 2023-02-13
+| [Civet](https://civet.dev/) | Written from scratch, aims to be 97+% compatible with existing CoffeeScript2 (via compiler pragmas) while also being 99% TS compatible. | 2024-12-20
 
 ### Friends (philosophically related)
 
