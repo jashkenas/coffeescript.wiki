@@ -508,6 +508,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Quixe](https://github.com/erkyrath/quixe) | A Glulx VM interpreter written in JavaScript |
 | [Gnusto](https://github.com/curiousdannii/gnusto) | A Z-Machine VM interpreter written in JavaScript |
 | [Logo Interpreter](http://www.calormen.com/logo/) | |
+| [Gaiman](https://gaiman.js.org/) | Ruby like language for creating Web based Terminal applications |
 | [Reb2Static](https://github.com/jankom/RebToStatic) | Rebol to JavaScript |
 | [RPN](https://github.com/adrusi/rpn) | Interpreter for a language with a Reverse Polish Notation syntax. |
 | [jsForth](https://github.com/brendanator/jsforth) | |
