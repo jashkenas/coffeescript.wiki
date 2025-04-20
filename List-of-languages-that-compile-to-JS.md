@@ -571,7 +571,8 @@ List of languages that compile to JavaScript and many other transpilers
 | [jison](https://github.com/zaach/jison) | Bison in JavaScript, used by CoffeeScript |
 | [nearley](https://github.com/hardmath123/nearley) | A fast, lightweight Earley parser generator |
 | [OMeta/JS](http://tinlizzie.org/ometa-js/#Sample_Project) | Metacompiler for many languages to many targets, including js. ([source](https://github.com/veged/ometa-js)) |
-| [PEG.js](http://pegjs.majda.cz/) | Parser generator for JavaScript based on the parsing expression grammar formalism |
+| [PEG.js](https://github.com/pegjs/pegjs) | Parser generator for JavaScript based on the parsing expression grammar formalism |
+| [Peggy.js](https://peggyjs.org/) | Sucessor to PEG.js |
 | [languagejs](https://github.com/tolmasky/language) | PEG parser written in JavaScript with first class errors |
 | [Canopy](https://github.com/jcoglan/canopy) | Self-hosting PEG parser compiler for JavaScript, influenced by Ruby parser generators such as Treetop and Citrus |
 | [JS/CC](http://jscc.phorward-software.com/) | LALR(1) parser generator |
