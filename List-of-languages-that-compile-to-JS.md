@@ -5,6 +5,7 @@ List of languages that compile to JavaScript and many other transpilers
 - [CoffeeScript + Family & Friends](#coffeescript--family--friends)
   * [Family (share genes with CoffeeScript)](#family-share-genes-with-coffeescript)
   * [Friends (philosophically related)](#friends-philosophically-related)
+- [Hyper Media JS](#hyper-media-js)
 - [JavaScript Extensions](#javascript-extensions)
   * [Security enforcing JavaScript](#security-enforcing-javascript)
   * [Static typing](#static-typing)
@@ -105,6 +106,14 @@ List of languages that compile to JavaScript and many other transpilers
 | [PearScript](https://github.com/kocisov/pearscript) | Shorthanding JavaScript one more time. | 2016-01-28 |
 | [RamdaScript](https://github.com/yosbelms/ramdascript) | JavaScript in the Ramda way. | 2018-01-23 |
 | [RoyalScript](https://github.com/jweinst1/Royalscript) | A functional language that has loops, types, structs, and much more. | 2017-03-23 |
+
+## Hyper Media JS
+
+| Name | Description |
+| :---- | :---- |
+| [HTMX](https://github.com/bigskysoftware/htmx) | A lightweight JavaScript library that extends HTML with AJAX requests, CSS transitions, and other hypermedia-driven interactions directly through HTML attributes. |
+| [HTMX PRO](https://github.com/hyperlibs/htmxpro) | A lightweight, ultra-reactive alternative to heavyweight frontend frameworks such as React and Next.js, with 200+ UI components for web applications, mobile interfaces, HUDs, and operating-system-style interfaces, designed for AI-assisted development with less frontend tooling overhead. |
+| [htmFX](https://github.com/hyperlibs/htmfx) | A declarative 3D, WebGPU, and spatial simulation engine for HTMX PRO, with HTML-based scene composition, physics simulation, particles, lighting, and spatial controls. |
 
 ## JavaScript Extensions
 
@@ -532,6 +541,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [YoptaScript](https://github.com/samgozman/YoptaScript) | Language for gopniks (post-Soviet aggressive young lower-class suburban male dwellers coming from families of poor education and income) |
 | [GLSL-Transpiler](https://github.com/stackgl/glsl-transpiler) | Compile GLSL to JavaScript |
 | [Kind](https://github.com/Kindelia/Kind) | Dependently-typed, functional programming and proof language. |
+
 
 ## Tools for Compiler Writers
 
