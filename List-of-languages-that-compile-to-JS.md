@@ -6,6 +6,9 @@ List of languages that compile to JavaScript and many other transpilers
   * [Family (share genes with CoffeeScript)](#family-share-genes-with-coffeescript)
   * [Friends (philosophically related)](#friends-philosophically-related)
 - [Hyper Media JS](#hyper-media-js)
+  * [HTMX](https://github.com/bigskysoftware/htmx) - A lightweight JavaScript library that brings AJAX, CSS transitions, and dynamic interactions directly to HTML through attributes.
+  * [HTMX PRO](https://github.com/hyperlibs/htmxpro) - A lightweight, ultra-reactive alternative to heavyweight frontend frameworks like React and Next.js, featuring 200+ UI components for web applications, games, HUDs, and operating-system-style interfaces, designed for AI-assisted development with less frontend tooling overhead.
+  * [htmFX](https://github.com/hyperlibs/htmfx) - A declarative 3D, WebGPU, and spatial simulation engine for HTMX PRO, supporting HTML-based scene composition, physics simulation, particles, lighting, and spatial controls.
 - [JavaScript Extensions](#javascript-extensions)
   * [Security enforcing JavaScript](#security-enforcing-javascript)
   * [Static typing](#static-typing)
