@@ -544,6 +544,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [YoptaScript](https://github.com/samgozman/YoptaScript) | Language for gopniks (post-Soviet aggressive young lower-class suburban male dwellers coming from families of poor education and income) |
 | [GLSL-Transpiler](https://github.com/stackgl/glsl-transpiler) | Compile GLSL to JavaScript |
 | [Kind](https://github.com/Kindelia/Kind) | Dependently-typed, functional programming and proof language. |
+| [Vi](https://github.com/victor-folorunso/vi-studio) | Beginner-friendly language for mobile apps; compiles to React Native (TypeScript/JSX) for Android, iOS and the web. Its IDE runs in the browser ([try it](https://victor-folorunso.github.io/vi-studio/)). |
 
 
 ## Tools for Compiler Writers
