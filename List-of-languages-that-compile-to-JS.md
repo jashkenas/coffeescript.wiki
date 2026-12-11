@@ -74,6 +74,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [Civet](https://civet.dev/) | Written from scratch, aims to be 97+% compatible with existing CoffeeScript2 (via compiler pragmas) while also being 99% TS compatible. | 2024-12-20
 | [Rip](https://github.com/shreeve/rip-lang) | Solar parser, S-Expression based, generated modern JS. CoffeeScript-like, 50% smaller, zero deps, self-hosting. Modern syntax & operators. | 2025-10-31
 
+
 ### Friends (philosophically related)
 
 | Name | Description | Last commit |
@@ -109,6 +110,7 @@ List of languages that compile to JavaScript and many other transpilers
 | [PearScript](https://github.com/kocisov/pearscript) | Shorthanding JavaScript one more time. | 2016-01-28 |
 | [RamdaScript](https://github.com/yosbelms/ramdascript) | JavaScript in the Ramda way. | 2018-01-23 |
 | [RoyalScript](https://github.com/jweinst1/Royalscript) | A functional language that has loops, types, structs, and much more. | 2017-03-23 |
+| [T](https://t-lang.dev) | Minimalist, CoffeeScript-inspired language with scope sigils (#block, @module, @@function), strict separation of declaration and mutation (":" vs "::"), one "each" loop for everything, and macros. Readable JavaScript output. | 2026-12-11 |
 
 ## Hyper Media JS
 
